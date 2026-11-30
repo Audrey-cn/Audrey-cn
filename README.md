@@ -42,6 +42,7 @@ lab_rules:
 
 | Experiment | What's cooking | Tech |
 | :--- | :--- | :--- |
+| [**`Oria`**](https://github.com/Audrey-cn/Oria) | 🪐 **Oria · 光屿** — Quiet Intelligence, Always in Focus. Local-first desktop AI companion & engineering workbench (`Oria Core` + `RPE-Harness`): 8 sculpted 3D mineral/kitsune archetypes with 60fps dual-depth Canvas motion, Companion ↔ Workbench dual-view, and native macOS Tray/Dock/Notification integration. <br><sub>*光随念动，静默成事：本地优先桌面 AI 伴侣与工程工作台（3D 伴侣物理动效、伴侣/工作台双视图、macOS 原生系统集成）。*</sub> | `Electron` `TypeScript` `React` `Python` |
 | [**`rpe-harness`**](https://github.com/Audrey-cn/rpe-harness) | ⚙️ Local-first, zero-daemon verifiable execution kernel for coding agents (`v2.3.2` · 3-OS native containment): stdio MCP + local Web/CLI Approval Inbox, 7 verified contracts + SDK, **5-family 10-step long-horizon: 50/50 pass vs 24/35 native, up to −98% tokens &amp; 13× faster**. <br><sub>*面向编程 Agent 的本地优先可验证执行内核（MCP + 本地审批台、7 大内置合约、五大家族 10 步大文件长线实测 50/50 全绿、最高省 98% Token）。*</sub> | `Python` `MCP` `Node.js` `SQLite` |
 | [**`universal-agent-embedding-kit`**](https://github.com/Audrey-cn/universal-agent-embedding-kit) | Model-agnostic, embeddable agent kit: verification, adaptive context, effort routing, cache-aware cost model & graded benchmarks — **evidence-first**, every metric red-teamed. <br><sub>*模型无关、证据优先的嵌入式 Agent 工具箱与基准测试。*</sub> | `Python` `LLM` `MCP` `Benchmarks` |
 
@@ -63,8 +64,8 @@ lab_rules:
 
 ## 🛠️ Lab Toolkit · 常用装备
 
-- **Languages:** `Python` · `Kotlin` · `HTML5 / WebGL2` · `Shell / Zsh`
-- **Playgrounds:** `Android (chroot / proot)` · `Linux / Wayland` · `macOS / OpenCore`
+- **Languages:** `TypeScript` · `Python` · `Kotlin` · `HTML5 / WebGL2` · `Shell / Zsh`
+- **Playgrounds:** `Electron Desktop` · `Android (chroot / proot)` · `Linux / Wayland` · `macOS / OpenCore`
 - **AI Stack:** `AI Coding Agents` · `MCP` · `Prompt Caching` · `Eval & Benchmarks`
 
 ---
