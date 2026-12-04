@@ -2,11 +2,11 @@
 
 # ⚡ Audrey's Cyber Lab · 赛博折腾实验室
 
-**Stuffing Linux desktops into phones, coaxing macOS onto a Panasonic laptop,<br />building self-bootstrapping AI agents, and shipping zero-dependency pocket games.**
+**Turning idle Android phones into ~3 W Linux servers &amp; workstations, coaxing macOS onto a Panasonic laptop,<br />building local-first BYOC AI agent desktops, and shipping zero-dependency pocket games.**
 
-*把完整桌面塞进手机 · 给松下小本子装黑苹果 · 给 AI Agent 造工具箱 · 顺手写点单文件离线小游戏*
+*把完整 Linux 桌面与 24/7 口袋服务器塞进手机 · 给松下小本子装黑苹果 · 打造本地优先自有算力 AI 桌面 · 顺手写点单文件离线小游戏*
 
-`🟢 Lab Status: Tinkering` · `🤖 AI Agents` · `📱 Android & Linux` · `🍎 Hackintosh` · `🎮 Pocket Games`
+`🟢 Lab Status: Shipping` · `🤖 BYOC AI Agents` · `📱 Android & Linux` · `🍎 Hackintosh` · `🎮 Pocket Games`
 
 </div>
 
@@ -16,6 +16,7 @@
 # $ cat ~/.audrey/lab_manifest.yml
 operator: Audrey (Audrey-cn)
 vibe:     Curious tinkerer · Systems hacker · AI agent builder · Weekend game dev
+now:      Oria · 光屿 (BYOC Agent Desktop) × Omarchy Android (~3 W Pocket Server) + RPE-Harness v2.3.2
 timeline: 2023–2024 Prompt Engineering → 2025 Private & Team R&D → 2026 Open-Source Extraction
 motto: |
   "If a device has a CPU, it deserves an unreasonable OS —
@@ -24,7 +25,7 @@ motto: |
 lab_rules:
   - Zero-dependency when possible   # 能单文件搞定，绝不拉一整个宇宙的依赖
   - Evidence-first & honest caveats # 实测说话，自己红队自己的基准数据
-  - Make weird hardware do cool things
+  - Own your hardware & your data   # 盘活闲置硬件，算力与数据主权握在自己手里
 ```
 
 ---
@@ -35,38 +36,40 @@ lab_rules:
 
 | Experiment | What's cooking | Tech |
 | :--- | :--- | :--- |
-| [**`omarchy-android`**](https://github.com/Audrey-cn/omarchy-android) | Run a full **Omarchy Wayland desktop** & ARM64 AI CLI suite (CC Switch, Codex, Claude, Hermes) directly on Android via Root `chroot` & Non-Root `proot`. <br><sub>*把完整的 Wayland 桌面和 ARM64 AI 套件直接塞进安卓手机里。*</sub> | `Kotlin` `Linux` `Wayland` `Android` |
-| [**`sv1-hackintosh`**](https://github.com/Audrey-cn/sv1-hackintosh) | Panasonic Let's Note **CF-SV1** (i5-1135G7 / Iris Xe 80EU) macOS 26 Tahoe + WhateverXe engineering repo, AMI BIOS IFR extractor & Tahoe tools. <br><sub>*松下 CF-SV1 黑苹果工程库、BIOS IFR 提取与显卡底层硬件调研。*</sub> | `Python` `OpenCore` `BIOS/IFR` `macOS` |
+| [**`omarchy-android`**](https://github.com/Audrey-cn/omarchy-android) | 📱 **Rootless Ubuntu 24.04 ARM64 + Sway Wayland** desktop &amp; native AI workstation (VS Code, Codex, Claude + CC Switch, Hermes, Firefox) by day; **~3 W silent 24/7 Oria Pocket Server** (built-in battery UPS, pre-bundled SSH/WayVNC/Tailscale coexisting with Clash/FlClash) by night — `v1.0.3`, verified on Android 17 Rootless (Redmi K90 Pro Max). <br><sub>*白天是免 Root 的 ARM64 Linux/AI 随身工作站，夜间化身 ~3 W 静音、自带电池 UPS 的 24/7 Oria 口袋服务器（Android 17 真机实测闭环）。*</sub> | `Kotlin` `Ubuntu` `Wayland` `Tailscale` |
+| [**`sv1-hackintosh`**](https://github.com/Audrey-cn/sv1-hackintosh) | 🍎 Panasonic Let's Note **CF-SV1** (i5-1135G7 / Iris Xe 80EU) macOS 26 Tahoe + WhateverXe engineering repo, AMI BIOS IFR extractor &amp; Tahoe tools. <br><sub>*松下 CF-SV1 黑苹果工程库、BIOS IFR 提取与显卡底层硬件调研。*</sub> | `Python` `OpenCore` `BIOS/IFR` `macOS` |
 
 ### 🤖 Bench 02 · AI Agent Infrastructure（AI Agent 基础设施与实验）
 
 | Experiment | What's cooking | Tech |
 | :--- | :--- | :--- |
-| [**`Oria`**](https://github.com/Audrey-cn/Oria) | 🪐 **Oria · 光屿** — Quiet Intelligence, Always in Focus. Local-first desktop AI companion & engineering workbench (`Oria Core` + `RPE-Harness`): 8 sculpted 3D mineral/kitsune archetypes with 60fps dual-depth Canvas motion, Companion ↔ Workbench dual-view, and native macOS Tray/Dock/Notification integration. <br><sub>*光随念动，静默成事：本地优先桌面 AI 伴侣与工程工作台（3D 伴侣物理动效、伴侣/工作台双视图、macOS 原生系统集成）。*</sub> | `Electron` `TypeScript` `React` `Python` |
-| [**`rpe-harness`**](https://github.com/Audrey-cn/rpe-harness) | ⚙️ Local-first, zero-daemon verifiable execution kernel for coding agents (`v2.3.2` · 3-OS native containment): stdio MCP + local Web/CLI Approval Inbox, 7 verified contracts + SDK, **5-family 10-step long-horizon: 50/50 pass vs 24/35 native, up to −98% tokens &amp; 13× faster**. <br><sub>*面向编程 Agent 的本地优先可验证执行内核（MCP + 本地审批台、7 大内置合约、五大家族 10 步大文件长线实测 50/50 全绿、最高省 98% Token）。*</sub> | `Python` `MCP` `Node.js` `SQLite` |
-| [**`universal-agent-embedding-kit`**](https://github.com/Audrey-cn/universal-agent-embedding-kit) | Model-agnostic, embeddable agent kit: verification, adaptive context, effort routing, cache-aware cost model & graded benchmarks — **evidence-first**, every metric red-teamed. <br><sub>*模型无关、证据优先的嵌入式 Agent 工具箱与基准测试。*</sub> | `Python` `LLM` `MCP` `Benchmarks` |
+| [**`Oria`**](https://github.com/Audrey-cn/Oria) | 🪐 **Oria · 光屿** — *Quiet Intelligence, Always in Focus.* Local-first AI Agent Desktop &amp; **BYOC Bot-Computer Environment** (`Oria Core` + `RPE-Harness`): 5-slot multi-engine **Workbench** ↔ persistent-heartbeat **Living Bots** (8 museum-sculpted 3D WebGL companions, Desktop Companion 2.0 `⌥ Space`), 3-tier self-owned Bot Computers (Local / Docker Linux / Android Pocket Server with 16:10 frosted-standby remote desktop), 3-Bucket Prompt Cache, Cooling-Index Context Hygiene &amp; **Bounded RSI**. <br><sub>*光随念动，静默成事：本地优先 AI 智能体桌面与自有算力（BYOC）Bot 电脑环境（多引擎工作台 × 持续心跳 3D 伴侣、三层自有算力副主机、三桶缓存与冷却索引、受控自主进化 RSI）。*</sub> | `Electron` `TypeScript` `React` `Python` `WebGL` |
+| [**`rpe-harness`**](https://github.com/Audrey-cn/rpe-harness) | ⚙️ Local-first, zero-daemon verifiable execution kernel for coding agents (`v2.3.2` · 3-OS native containment): stdio MCP + local Web/CLI Approval Inbox, 7 verified contracts + SDK, **5-family 10-step long-horizon: 50/50 pass vs 24/35 native, up to −98% tokens &amp; 13× faster**. <br><sub>*面向编程 Agent 的本地优先可验证执行内核（MCP + 本地审批台、7 大内置合约、五大家族 10 步大文件长线实测 50/50 全绿、最高省 98% Token、提速 13×）。*</sub> | `Python` `MCP` `Node.js` `SQLite` |
+| [**`universal-agent-embedding-kit`**](https://github.com/Audrey-cn/universal-agent-embedding-kit) | 🧬 Model-agnostic, embeddable agent kit: verification, adaptive context, effort routing, cache-aware cost model &amp; graded benchmarks — **evidence-first**, every metric red-teamed. <br><sub>*模型无关、证据优先的嵌入式 Agent 工具箱与基准测试。*</sub> | `Python` `LLM` `MCP` `Benchmarks` |
+
+> 🔗 **Cross-Bench Synergy · 跨实验台联动：** [`Oria`](https://github.com/Audrey-cn/Oria)（桌面端与多智能体编排） ↔ [`omarchy-android`](https://github.com/Audrey-cn/omarchy-android)（旧手机 ~3 W 静音 24/7 口袋服务器） + [`rpe-harness`](https://github.com/Audrey-cn/rpe-harness)（确定性独立验真内核）—— 一套 100% 自有硬件、零云端锁定的个人 Agent 基础设施。
 
 ### 🎮 Bench 03 · Pocket Indie Games（零依赖离线游戏实验室）
 
 | Experiment | What's cooking | Tech |
 | :--- | :--- | :--- |
-| [**`indie-game-lab`**](https://github.com/Audrey-cn/indie-game-lab) · [▶ **Play Live**](https://audrey-cn.github.io/indie-game-lab/) | Zero-dependency, single-file, 100% offline browser games: **Lunar Field Station** (WebGL2 lunar exploration), **Roomba Raid** `v0.9.0` (roguelite living-room extraction) & **Meowball Rush** `v0.3.0` (cel-shaded 3D kitty hamsterball). <br><sub>*单 HTML 文件即点即玩、完全离线的三款原创小游戏：月面采集站、半夜扫地机与魔女猫球。*</sub> | `HTML5` `WebGL2` `Three.js` `Single-File` |
+| [**`indie-game-lab`**](https://github.com/Audrey-cn/indie-game-lab) · [▶ **Play Live**](https://audrey-cn.github.io/indie-game-lab/) | 🎮 Zero-dependency, single-file, 100% offline browser games: **Lunar Field Station** (WebGL2 lunar exploration), **Roomba Raid** `v0.9.0` (roguelite living-room extraction) &amp; **Meowball Rush** `v0.3.0` (cel-shaded 3D kitty hamsterball). <br><sub>*单 HTML 文件即点即玩、完全离线的三款原创小游戏：月面采集站、半夜扫地机与魔女猫球。*</sub> | `HTML5` `WebGL2` `Three.js` `Single-File` |
 
 ---
 
 ## 🧭 Lab Log · 演进脉络
 
 - **`2023 – 2024` · Prompt Engineering Research** — Deep-dive into prompt architecture, structured reasoning, and failure modes of LLM-only workflows. *(提示词工程研究与大模型能力边界探索)*
-- **`2025 (since Q1)` · Private & Team Engineering** — Transitioned from prompts to real systems with my team: internal AI agent infrastructure, evaluation pipelines, and cross-device prototypes. *(与团队转入私仓工程化研发：Agent 底座、评测体系与跨端原型)*
-- **`2026 – Present` · Open-Source Extraction** — Sanitized and open-sourced reusable kernels, benchmarks, hardware dossiers, and pocket games for public collaboration. *(提炼脱敏通用内核与实验项目，全面转向开源与实测协作)*
+- **`2025 (since Q1)` · Private &amp; Team Engineering** — Transitioned from prompts to real systems with my team: internal AI agent infrastructure, evaluation pipelines, and cross-device prototypes. *(与团队转入私仓工程化研发：Agent 底座、评测体系与跨端原型)*
+- **`2026 – Present` · Open-Source Extraction &amp; BYOC Stack** — Sanitized and open-sourced verifiable kernels (`rpe-harness`), mobile Linux workstations (`omarchy-android`), local-first agent desktops (`Oria`), hardware dossiers, and pocket games for public collaboration. *(提炼脱敏通用内核、掌上 Linux 口袋服务器与自有算力 AI 桌面，全面转向开源与实测协作)*
 
 ---
 
 ## 🛠️ Lab Toolkit · 常用装备
 
 - **Languages:** `TypeScript` · `Python` · `Kotlin` · `HTML5 / WebGL2` · `Shell / Zsh`
-- **Playgrounds:** `Electron Desktop` · `Android (chroot / proot)` · `Linux / Wayland` · `macOS / OpenCore`
-- **AI Stack:** `AI Coding Agents` · `MCP` · `Prompt Caching` · `Eval & Benchmarks`
+- **Playgrounds:** `Electron Desktop` · `Android (proot / chroot)` · `Linux / Wayland` · `Docker` · `Tailscale` · `macOS / OpenCore`
+- **AI Stack:** `AI Coding Agents` · `Verifiable Execution (RPE)` · `MCP` · `Prompt Caching` · `Bounded RSI` · `Eval & Benchmarks`
 
 ---
 
