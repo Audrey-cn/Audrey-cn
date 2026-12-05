@@ -37,6 +37,7 @@ lab_rules:
 | Experiment | What's cooking | Tech |
 | :--- | :--- | :--- |
 | [**`omarchy-android`**](https://github.com/Audrey-cn/omarchy-android) | 📱 **Rootless Ubuntu 24.04 ARM64 + Sway Wayland** desktop &amp; native AI workstation (VS Code, Codex, Claude + CC Switch, Hermes, Firefox) by day; **~3 W silent 24/7 Oria Pocket Server** (built-in battery UPS, pre-bundled SSH/WayVNC/Tailscale coexisting with Clash/FlClash) by night — `v1.0.3`, verified on Android 17 Rootless (Redmi K90 Pro Max). <br><sub>*白天是免 Root 的 ARM64 Linux/AI 随身工作站，夜间化身 ~3 W 静音、自带电池 UPS 的 24/7 Oria 口袋服务器（Android 17 真机实测闭环）。*</sub> | `Kotlin` `Ubuntu` `Wayland` `Tailscale` |
+| [**`cf-sv9-hackintosh`**](https://github.com/Audrey-cn/cf-sv9-hackintosh) | 🍎 Panasonic Let's Note **CF-SV9** (i5-10310U / Comet Lake) **macOS 14.7.7 Sonoma** daily-driver OpenCore 1.0.8 EFI (`v1.6.0`, **SIP enabled**): tuned circular RMI4 touchpad, USB-C DP Alt Mode (`igfxagdc=0`), S3 lid sleep &amp; custom-built **Intel SST DMIC** built-in array mic. <br><sub>*松下 CF-SV9 黑苹果日用完全体（开启 SIP、圆盘触控防误触、Type-C 一线通、合盖 S3 睡眠与自编译 Intel SST DMIC 内置阵列麦全通）。*</sub> | `OpenCore` `ACPI` `IntelSSTDMIC` `macOS` |
 | [**`sv1-hackintosh`**](https://github.com/Audrey-cn/sv1-hackintosh) | 🍎 Panasonic Let's Note **CF-SV1** (i5-1135G7 / Iris Xe 80EU) macOS 26 Tahoe + WhateverXe engineering repo, AMI BIOS IFR extractor &amp; Tahoe tools. <br><sub>*松下 CF-SV1 黑苹果工程库、BIOS IFR 提取与显卡底层硬件调研。*</sub> | `Python` `OpenCore` `BIOS/IFR` `macOS` |
 
 ### 🤖 Bench 02 · AI Agent Infrastructure（AI Agent 基础设施与实验）
