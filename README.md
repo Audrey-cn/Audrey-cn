@@ -16,7 +16,7 @@
 # $ cat ~/.audrey/lab_manifest.yml
 operator: Audrey (Audrey-cn)
 vibe:     Curious tinkerer · Systems hacker · AI agent builder · Weekend game dev
-now:      Oria · 光屿 (BYOC Agent Desktop) × Omarchy Android (~3 W Pocket Server) + RPE-Harness v2.3.2
+now:      Oria · 光屿 (BYOC Agent Desktop) × splash-m1-turbo (M1 Max 97 tok/s Qwen4) × Omarchy Android (~3 W Pocket Server)
 timeline: 2023–2024 Prompt Engineering → 2025 Private & Team R&D → 2026 Open-Source Extraction
 motto: |
   "If a device has a CPU, it deserves an unreasonable OS —
@@ -45,6 +45,7 @@ lab_rules:
 | Experiment | What's cooking | Tech |
 | :--- | :--- | :--- |
 | [**`Oria`**](https://github.com/Audrey-cn/Oria) | 🪐 **Oria · 光屿** — *Quiet Intelligence, Always in Focus.* Local-first AI Agent Desktop &amp; **BYOC Bot-Computer Environment** (`Oria Core` + `RPE-Harness`): 5-slot multi-engine **Workbench** ↔ persistent-heartbeat **Living Bots** (8 museum-sculpted 3D WebGL companions, Desktop Companion 2.0 `⌥ Space`), 3-tier self-owned Bot Computers (Local / Docker Linux / Android Pocket Server with 16:10 frosted-standby remote desktop), 3-Bucket Prompt Cache, Cooling-Index Context Hygiene &amp; **Bounded RSI**. <br><sub>*光随念动，静默成事：本地优先 AI 智能体桌面与自有算力（BYOC）Bot 电脑环境（多引擎工作台 × 持续心跳 3D 伴侣、三层自有算力副主机、三桶缓存与冷却索引、受控自主进化 RSI）。*</sub> | `Electron` `TypeScript` `React` `Python` `WebGL` |
+| [**`splash-m1-turbo`**](https://github.com/Audrey-cn/splash-m1-turbo) | ⚡ **Apple7 (M1 Series) Metal 4 + ANE + Local MLX DFlash2 Self-Distillation** fork of Splash (`v1.8.0-m1-turbo`): pushes **Qwen4-35B-A3B (4.6-bit + Full Vision + 128K NVFP4 KV)** on a 24-core M1 Max from 26 tok/s up to **97.2 tok/s** JSON / **68.4 tok/s** code / **65–72 tok/s** in 64K live Agent sessions (`0.2s` TTFT), with custom 4-row MoE `down`, in-place narrow MMA + Split-K2, ANE prefill offload &amp; 15-min local MLX on-policy `DFlash2` trainer (`+22.2%` acceptance, 100% lossless). <br><sub>*面向 Apple M1 全系的 Metal 4 + ANE + 本地 MLX DFlash2 自蒸馏加速引擎：在 M1 Max 24 核上无损保留 4.6-bit 智商与完整视觉、128K 上下文实战稳跑 65~72 tok/s（峰值 97.2 tok/s、首字 0.2s），附带预编译 Release 与 15 分钟同源草稿自蒸馏工具链。*</sub> | `Metal 4` `C++20` `ANE` `MLX` |
 | [**`agy-mirage`**](https://github.com/Audrey-cn/agy-mirage) | 🌌 **Mirage** — Universal GenAI Gateway &amp; Capability Completion Control Deck for Antigravity / Codex / Claude (`v0.3.0` · macOS / Windows / Linux): 1:1 drag-and-drop model slots, 4-tier Web Search + live weather/body extraction, built-in `/mcp` Image Sidecar with zero-residue restore, Vision Relay, deterministic Subagent Brain Routing (`browser` / `research` / `Fast-Tier`), Thought Guard &amp; 95%–98% Prompt Cache protection. <br><sub>*全协议本地大模型网关与能力补齐控制台：三端桌面应用、4 级联网搜索、内置 MCP 生图零残留联动、视觉接力、子代理大脑分流、思考防空转与 95%+ 缓存保护。*</sub> | `Electron` `TypeScript` `React` `MCP` |
 | [**`rpe-harness`**](https://github.com/Audrey-cn/rpe-harness) | ⚙️ Local-first, zero-daemon verifiable execution kernel for coding agents (`v2.3.2` · 3-OS native containment): stdio MCP + local Web/CLI Approval Inbox, 7 verified contracts + SDK, **5-family 10-step long-horizon: 50/50 pass vs 24/35 native, up to −98% tokens &amp; 13× faster**. <br><sub>*面向编程 Agent 的本地优先可验证执行内核（MCP + 本地审批台、7 大内置合约、五大家族 10 步大文件长线实测 50/50 全绿、最高省 98% Token、提速 13×）。*</sub> | `Python` `MCP` `Node.js` `SQLite` |
 | [**`universal-agent-embedding-kit`**](https://github.com/Audrey-cn/universal-agent-embedding-kit) | 🧬 Model-agnostic, embeddable agent kit: verification, adaptive context, effort routing, cache-aware cost model &amp; graded benchmarks — **evidence-first**, every metric red-teamed. <br><sub>*模型无关、证据优先的嵌入式 Agent 工具箱与基准测试。*</sub> | `Python` `LLM` `MCP` `Benchmarks` |
@@ -69,7 +70,7 @@ lab_rules:
 
 ## 🛠️ Lab Toolkit · 常用装备
 
-- **Languages:** `TypeScript` · `Python` · `Kotlin` · `HTML5 / WebGL2` · `Shell / Zsh`
+- **Languages:** `TypeScript` · `Python` · `C++20 / Metal 4` · `Kotlin` · `HTML5 / WebGL2` · `Shell / Zsh`
 - **Playgrounds:** `Electron Desktop` · `Android (proot / chroot)` · `Linux / Wayland` · `Docker` · `Tailscale` · `macOS / OpenCore`
 - **AI Stack:** `AI Coding Agents` · `Verifiable Execution (RPE)` · `MCP` · `Prompt Caching` · `Bounded RSI` · `Eval & Benchmarks`
 
