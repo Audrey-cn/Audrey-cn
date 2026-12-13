@@ -52,10 +52,11 @@ lab_rules:
 
 > 🔗 **Cross-Bench Synergy · 跨实验台联动：** [`Oria`](https://github.com/Audrey-cn/Oria)（桌面端与多智能体编排） ↔ [`omarchy-android`](https://github.com/Audrey-cn/omarchy-android)（旧手机 ~3 W 静音 24/7 口袋服务器） + [`rpe-harness`](https://github.com/Audrey-cn/rpe-harness)（确定性独立验真内核）—— 一套 100% 自有硬件、零云端锁定的个人 Agent 基础设施。
 
-### 🎮 Bench 03 · Pocket Indie Games（零依赖离线游戏实验室）
+### 🎮 Bench 03 · Pocket Games & Retro Revival（离线游戏与老游戏复活实验室）
 
 | Experiment | What's cooking | Tech |
 | :--- | :--- | :--- |
+| [**`retro-android-revival`**](https://github.com/Audrey-cn/retro-android-revival) | 🕹️ **Legacy Android Game Preservation &amp; Ultra-Low-Power Lab** (verified on Android 17 / Redmi K90 Pro Max): **XCOM: Enemy Within 1.7.0** (UE3 60/90 FPS + `FRingBuffer` NOP + LTPO/smart-idle **`9.53 W → 2.11 W`**, GLES2 CAS+ACES Post-FX, 16:9 stretch-fill, full Simplified Chinese + 717 voice subtitles, `-57%` storage, holographic UI &amp; edge-snap `DEV` panel) &amp; **Beat Da Beat 1.0.0** (zero-edit Unity IL2CPP runtime reflection debug overlay, **`2.29 W`**) — source patches only, zero third-party assets. <br><sub>*面向 Android 17 旗舰机的老手游复活与超低功耗研究库：XCOM 60 FPS 战斗实测低至 2.11 W（−78%）、CAS+ACES 滤镜、全量汉化与无损瘦身 −57%；Beat Da Beat 零改库 IL2CPP 霓虹贴边调试面板（2.29 W）。严格合规，零游戏素材入库。*</sub> | `Android 17` `UE3 / IL2CPP` `GLES2` `Perfetto` |
 | [**`indie-game-lab`**](https://github.com/Audrey-cn/indie-game-lab) · [▶ **Play Live**](https://audrey-cn.github.io/indie-game-lab/) | 🎮 Zero-dependency, single-file, 100% offline browser games: **Lunar Field Station** (WebGL2 lunar exploration), **Roomba Raid** `v0.9.0` (roguelite living-room extraction) &amp; **Meowball Rush** `v0.3.0` (cel-shaded 3D kitty hamsterball). <br><sub>*单 HTML 文件即点即玩、完全离线的三款原创小游戏：月面采集站、半夜扫地机与魔女猫球。*</sub> | `HTML5` `WebGL2` `Three.js` `Single-File` |
 
 ---
