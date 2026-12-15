@@ -1,123 +1,89 @@
 <div align="center">
 
-<img src="https://github.com/Audrey-cn.png?size=128" width="84" height="84" style="border-radius: 50%;" alt="Audrey-cn" />
+# Audrey’s Cyber Lab · 赛博折腾实验室
 
-# ⚡ Audrey's Cyber Lab
+**If it has a CPU, I’ll try something unreasonable.**
 
-**Recompiling PS4 binaries to Android ARM64 Vulkan, turning idle phones into ~3 W Linux servers,<br />building local-first BYOC AI agent desktops, and reviving console classics in the browser &amp; pocket.**
+I bring console games to phones, give old devices another life with Linux, and build local-first workbenches for AI agents.<br>
+Play the games. Read the notes. Try the parts you can reproduce.
 
-**English** · [**简体中文**](README.zh-CN.md)
+[**Play the original games**][play] · [**Read a porting retrospective**][port-log] · [**Meet Oria**][oria]<br>
+**English** · [简体中文](README.zh-CN.md)
 
-<br />
-
-[![Lab Status](https://img.shields.io/badge/Lab_Status-Shipping-10B981?style=for-the-badge)](#active-lab-benches)
-[![PS4 AOT](https://img.shields.io/badge/PS4_→_ARM64-AOT_%2B_Turnip_Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white)](https://github.com/Audrey-cn/srwog-md-android)
-[![BYOC Agents](https://img.shields.io/badge/BYOC-AI_Agent_Stack-6366F1?style=for-the-badge)](https://github.com/Audrey-cn/Oria)
-[![Pocket Linux](https://img.shields.io/badge/~3W-Pocket_Linux_Server-0EA5E9?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/Audrey-cn/omarchy-android)
-[![Game Ports](https://img.shields.io/badge/Game_Ports-4_Public_Repos-F59E0B?style=for-the-badge)](https://github.com/Audrey-cn?tab=repositories&q=game-port)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/cyber-lab-mobile.svg">
+  <img src="assets/cyber-lab.svg" alt="Three workbenches: devices, games, and agents" width="100%">
+</picture>
 
 </div>
+
+---
+
+## 01 / Games and console ports
+
+**Play a round.** [Indie Game Lab][games] has three original single-file games: Lunar Field Station, Roomba Raid, and Meowball Rush. [Play online][play] or open the downloaded HTML offline.
+
+**Then see how a console fit in a pocket.** In [SRW OG: The Moon Dwellers][srw], I brought PS4 execution to Android ARM64 and worked on tapping tactical tiles directly instead of covering the game with a virtual gamepad. The capture is from a device run. A playable build requires your own game data (BYOG).
+
+[![The Moon Dwellers running on Android hardware][srw-shot]][port-log]
+
+<details>
+<summary>More from this bench: browser ports and Android game preservation</summary>
+
+- [Odin Sphere][odin]: hand-painted console UI on the web, with touch, gamepad, and keyboard input.
+- [Dragon Quest Builders][dqb]: predictable block placement and a crafting menu that feels at home on a console.
+- [Retro Android Revival · source and documentation][retro]: compatibility, frame pacing, and power measurements for older games on newer Android hardware.
+
+</details>
+
+## 02 / Agent workbenches
+
+I want agents whose work I can follow and verify: who ran the task, what changed, and where I need to approve an action.
+
+- [**Oria**][oria] is the desktop I work from. Run agents side by side and inspect diffs, tests, and verification in one place.
+- [**Mirage / Agent Dispatch**][dispatch] connects model providers, routes work, and brings back task receipts.
+- [**RPE Harness**][rpe] verifies execution. The [benchmark and receipts][rpe-evidence] separate the paired comparison from the extended test set.
+
+<details>
+<summary>More from this bench: embeddable tools and local inference on M1</summary>
+
+- [Universal Agent Embedding Kit][uaek]: embeddable context management, task routing, and evaluation.
+- [Splash M1 Turbo][splash]: local inference on Apple M1. The [M1 Max measurements][splash-evidence] report JSON, 64K agent sessions, and other workloads separately.
+
+</details>
+
+## 03 / A second life for old hardware
+
+[**Omarchy Android**][omarchy] puts a Linux workstation on an Android phone and can turn it into a pocket server after work. The [CF-SV1][sv1] and [CF-SV9][sv9] notebooks cover two Panasonic laptops, from trackpads to sleep and audio.
 
 ---
 
 ```yaml
 # $ cat ~/.audrey/lab_manifest.yml
-operator: Audrey (Audrey-cn)
-vibe:     Systems hacker · Console AOT porter · AI agent architect · Hardware tinkerer
-now:      PS4→Android ARM64 AOT (SRW OG: MD) × WebGL Console Ports × Oria BYOC Desktop × M1 Max 97 tok/s Qwen4
-timeline: 2023–2024 Prompt Engineering → 2025 Private & Team R&D → 2026 Open-Source Extraction & Console Porting
-motto: |
-  "If a device has a CPU, it deserves an unreasonable OS —
-   a PS4 AOT binary, or at least a single-file game."
-lab_rules:
-  - Zero-emulator-smell UX          # Native console craft & direct touch over floating D-pads
-  - Evidence-first & honest caveats # Real-hardware benchmarks, red-teamed by default
-  - Own your hardware & your data   # Local-first compute, zero cloud lock-in
+operator: Audrey
+rules:
+  - Test on real hardware before drawing conclusions.
+  - Keep the conditions with the measurements.
+  - Keep local execution an option.
 ```
 
----
+Have an idle device of your own? Bring the model, OS, and enough detail to reproduce what you found.
 
-## 🎮 Featured Real-Hardware Captures
-
-<table>
-  <tr>
-    <td align="center" width="33.3%">
-      <a href="https://github.com/Audrey-cn/srwog-md-android">
-        <img src="https://raw.githubusercontent.com/Audrey-cn/srwog-md-android/main/docs/showcase/00_hero_lunar_battle.webp" alt="SRW OG: The Moon Dwellers Android ARM64 AOT" width="100%" />
-      </a><br />
-      <strong><a href="https://github.com/Audrey-cn/srwog-md-android">SRW OG: Moon Dwellers</a></strong><br />
-      <sub>PS4 → Android ARM64 AOT · Turnip Vulkan · 14 MB APK</sub>
-    </td>
-    <td align="center" width="33.3%">
-      <a href="https://github.com/Audrey-cn/odin-sphere-port">
-        <img src="https://raw.githubusercontent.com/Audrey-cn/odin-sphere-port/main/docs/showcase/01_storybook_desktop.webp" alt="Odin Sphere Leifthrasir WebGL Port" width="100%" />
-      </a><br />
-      <strong><a href="https://github.com/Audrey-cn/odin-sphere-port">Odin Sphere WebGL</a></strong><br />
-      <sub>Three.js 60–120Hz · Native Vanillaware UI · 5-tap CAS</sub>
-    </td>
-    <td align="center" width="33.3%">
-      <a href="https://github.com/Audrey-cn/dqb-port">
-        <img src="https://raw.githubusercontent.com/Audrey-cn/dqb-port/main/docs/showcase/00_hero_daylight_3d.webp" alt="Dragon Quest Builders WebGL Port" width="100%" />
-      </a><br />
-      <strong><a href="https://github.com/Audrey-cn/dqb-port">Dragon Quest Builders</a></strong><br />
-      <sub>Three.js 60 FPS · Classic DQ Command UI · 1,018 Tests</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🧪 Active Lab Benches
-
-### 🎮 Bench 01 · Console Porting, AOT Recompilation &amp; Retro Revival
-
-| Repository | Highlights | Stack |
-| :--- | :--- | :--- |
-| [**`srwog-md-android`**](https://github.com/Audrey-cn/srwog-md-android) | 🚀 **PS4 x86-64 → Android ARM64 AOT Port** (`M6.1` · BYOG): `PS4Recomp` + `shadPS4` Vulkan + rootless **Turnip 1.4.370**, 8 GiB 39-bit VA arena, Zstd-19 `.zpsarc` + 720p HEVC (`12 GB → 6.8 GB`, **14 MB** APK), `<0.1 ms` 3D direct touch, 7-wing aged steel rotary wheel &amp; **5 bundled Agent Skills**. | `C / C++` `ARM64 AOT` `Vulkan` `Turnip` |
-| [**`odin-sphere-port`**](https://github.com/Audrey-cn/odin-sphere-port) | 🎨 **Odin Sphere Leifthrasir — WebGL Port** (`v2.5.2` · BYOG): 100% native `Interface` rig `INPUT` tab, sculpted sapphire Controls plaque, red-wax emergency heal seal, 5-tap CAS clarity &amp; 3-mode (Touch / Gamepad / Keyboard) UX. | `JavaScript` `Three.js` `WebGL2` `CAS` |
-| [**`dqb-port`**](https://github.com/Audrey-cn/dqb-port) | 🧱 **Dragon Quest Builders — WebGL 60 FPS Port** (`v2.4` · BYOG): daylight 3D voxel lighting, single-layer parchment workbench with touch-aware keycap hiding, 290px Classic DQ Command Window &amp; 1,018 passing tests. | `TypeScript` `Three.js` `Vite` `Vitest` |
-| [**`retro-android-revival`**](https://github.com/Audrey-cn/retro-android-revival) | 🕹️ **Android 17 / Adreno 840 Retro Revival Toolkit**: **XCOM: EW 1.7.0** (UE3 60/90 FPS, **`9.53 W → 2.11 W`**, GLES2 CAS+ACES, `-57%` storage) &amp; **Beat Da Beat 1.0.0** (zero-edit IL2CPP reflection overlay, **`2.29 W`**) — source patches &amp; binary AXML/Perfetto tools only. | `Android 17` `UE3 / IL2CPP` `GLES2` `Perfetto` |
-| [**`indie-game-lab`**](https://github.com/Audrey-cn/indie-game-lab) · [▶ **Play**](https://audrey-cn.github.io/indie-game-lab/) | 🎲 Zero-dependency, single-file offline browser games: **Lunar Field Station** (WebGL2), **Roomba Raid** `v0.9.0` &amp; **Meowball Rush** `v0.3.0`. | `HTML5` `WebGL2` `Three.js` `Single-File` |
-
-### 🤖 Bench 02 · AI Agent Infrastructure &amp; Local Inference
-
-| Repository | Highlights | Stack |
-| :--- | :--- | :--- |
-| [**`Oria`**](https://github.com/Audrey-cn/Oria) | 🪐 **Oria · 光屿** — Local-first AI Agent Desktop &amp; **BYOC Bot-Computer Environment**: 5-slot multi-engine Workbench ↔ persistent-heartbeat 3D WebGL Living Bots, 3-tier self-owned Bot Computers (Local / Docker / Android Pocket Server) &amp; Bounded RSI. | `Electron` `TypeScript` `React` `Python` `WebGL` |
-| [**`splash-m1-turbo`**](https://github.com/Audrey-cn/splash-m1-turbo) | ⚡ **Apple7 (M1) Metal 4 + ANE + Local MLX DFlash2** fork (`v1.8.0-m1-turbo`): accelerates **Qwen4-35B-A3B (4.6-bit + Vision + 128K NVFP4 KV)** on 24-core M1 Max from 26 tok/s up to **97.2 tok/s** JSON / **65–72 tok/s** in 64K Agent sessions (`0.2s` TTFT). | `Metal 4` `C++20` `ANE` `MLX` |
-| [**`agent-dispatch`**](https://github.com/Audrey-cn/agent-dispatch) | 🌌 **Mirage Desktop &amp; Agent Dispatch** — Local multi-protocol LLM gateway (OpenAI / Anthropic / Gemini) &amp; independent Agent orchestrator with 5 specialized engineering role pools, MCP Image Sidecar, Vision Relay &amp; 95%+ Prompt Cache protection. | `Electron` `TypeScript` `React` `MCP` |
-| [**`rpe-harness`**](https://github.com/Audrey-cn/rpe-harness) | ⚙️ **Zero-Daemon Verifiable Execution Kernel** (`v2.3.2` · 3-OS native containment): stdio MCP + Approval Inbox, 7 verified contracts; **50/50 pass vs 24/35 native** on 10-step long-horizon tasks (**−98% tokens &amp; 13× faster**). | `Python` `MCP` `Node.js` `SQLite` |
-| [**`universal-agent-embedding-kit`**](https://github.com/Audrey-cn/universal-agent-embedding-kit) | 🧬 Model-agnostic, embeddable agent kit: verification, adaptive context, effort routing, cache-aware cost model &amp; red-teamed cross-platform benchmarks. | `Python` `LLM` `MCP` `Benchmarks` |
-
-### 📱 Bench 03 · Systems &amp; Hardware Tinkering
-
-| Repository | Highlights | Stack |
-| :--- | :--- | :--- |
-| [**`omarchy-android`**](https://github.com/Audrey-cn/omarchy-android) | 📱 **Rootless Ubuntu 24.04 ARM64 + Sway Wayland** workstation by day, **~3 W silent 24/7 Oria Pocket Server** (built-in battery UPS, SSH/WayVNC/Tailscale) by night — verified on Android 17 Rootless. | `Kotlin` `Ubuntu` `Wayland` `Tailscale` |
-| [**`cf-sv9-hackintosh`**](https://github.com/Audrey-cn/cf-sv9-hackintosh) | 🍎 Panasonic Let's Note **CF-SV9** (i5-10310U) **macOS 14.7.7 Sonoma** daily-driver OpenCore 1.0.8 EFI (`v1.6.0`, SIP enabled): circular RMI4 touchpad, USB-C DP Alt Mode, S3 lid sleep &amp; custom **Intel SST DMIC** array mic. | `OpenCore` `ACPI` `IntelSSTDMIC` `macOS` |
-| [**`sv1-hackintosh`**](https://github.com/Audrey-cn/sv1-hackintosh) | 🍎 Panasonic Let's Note **CF-SV1** (i5-1135G7 / Iris Xe 80EU) macOS 26 Tahoe + WhateverXe engineering repo, AMI BIOS IFR extractor &amp; low-level display tooling. | `Python` `OpenCore` `BIOS/IFR` `macOS` |
-
-> 🔗 **Cross-Bench Synergy:** [`Oria`](https://github.com/Audrey-cn/Oria) (Desktop Orchestration) ↔ [`omarchy-android`](https://github.com/Audrey-cn/omarchy-android) (~3 W Pocket Server) + [`rpe-harness`](https://github.com/Audrey-cn/rpe-harness) (Verifiable Execution) + **5 Open-Source Console Porting Agent Skills** ([`srwog-md-android/skills`](https://github.com/Audrey-cn/srwog-md-android/tree/main/skills)).
-
----
-
-## 🧭 Lab Log
-
-- **`2023 – 2024` · Prompt Engineering Research** — Structured reasoning, prompt architecture, and failure modes of LLM-only workflows.
-- **`2025` · Private &amp; Team Engineering** — Built internal AI agent infrastructure, evaluation pipelines, and cross-device prototypes.
-- **`2026 – Present` · Open-Source Extraction, BYOC Stack &amp; Console AOT Porting** — Open-sourced verifiable agent kernels, local-first desktops, M1 Metal 4 acceleration, mobile Linux servers, and PS4/WebGL/Android console porting research.
-
----
-
-## 🛠️ Lab Toolkit
-
-- **Systems &amp; Graphics:** `C / C++20` · `ARM64 AOT` · `Vulkan / Turnip` · `Metal 4 / ANE` · `WebGL2 / Three.js` · `GLES2 / CAS`
-- **Apps &amp; Automation:** `TypeScript` · `Python` · `Kotlin` · `Electron` · `React` · `Shell / Zsh`
-- **Playgrounds:** `Android (ARM64 / proot / chroot)` · `Linux / Wayland` · `macOS / OpenCore` · `Docker` · `Tailscale`
-- **AI Stack:** `AI Coding Agents` · `Verifiable Execution (RPE)` · `MCP` · `Prompt Caching` · `MLX DFlash2` · `Bounded RSI`
-
----
-
-<div align="center">
-  <sub>🤝 <strong>Open Collaboration:</strong> Forks, Issues, and Pull Requests are warmly welcomed across all public repositories.</sub>
-</div>
+[play]: https://audrey-cn.github.io/indie-game-lab/
+[port-log]: https://github.com/Audrey-cn/srwog-md-android/blob/main/docs/engineering/porting-retrospective.md
+[oria]: https://github.com/Audrey-cn/Oria
+[games]: https://github.com/Audrey-cn/indie-game-lab
+[srw]: https://github.com/Audrey-cn/srwog-md-android
+[srw-shot]: https://raw.githubusercontent.com/Audrey-cn/srwog-md-android/main/docs/showcase/00_hero_lunar_battle.webp
+[odin]: https://github.com/Audrey-cn/odin-sphere-port
+[dqb]: https://github.com/Audrey-cn/dqb-port
+[retro]: https://github.com/Audrey-cn/retro-android-revival#readme
+[dispatch]: https://github.com/Audrey-cn/agent-dispatch
+[rpe]: https://github.com/Audrey-cn/rpe-harness
+[rpe-evidence]: https://github.com/Audrey-cn/rpe-harness/blob/main/README.md#L92-L104
+[uaek]: https://github.com/Audrey-cn/universal-agent-embedding-kit
+[splash]: https://github.com/Audrey-cn/splash-m1-turbo
+[splash-evidence]: https://github.com/Audrey-cn/splash-m1-turbo/blob/m1-turbo/README.md#L20-L33
+[omarchy]: https://github.com/Audrey-cn/omarchy-android
+[sv1]: https://github.com/Audrey-cn/sv1-hackintosh
+[sv9]: https://github.com/Audrey-cn/cf-sv9-hackintosh

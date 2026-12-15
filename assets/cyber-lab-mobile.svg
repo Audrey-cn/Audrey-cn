@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 236" role="img" aria-labelledby="title">
+<title id="title">Three workbenches: handheld hardware, console graphics, and agent orchestration</title>
+<defs>
+  <linearGradient id="shell" x2="100%" y2="100%"><stop stop-color="#131c36"/><stop offset=".53" stop-color="#080e1c"/><stop offset="1" stop-color="#0d172c"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#5582ab" stop-opacity=".22"/><stop offset="1" stop-color="#5582ab" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#a5bce5" stroke-opacity=".12"/></pattern>
+  <linearGradient id="signal"><stop stop-color="#67d6d6"/><stop offset="1" stop-color="#b5a5e9"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="598" height="234" rx="15" fill="url(#shell)" stroke="#475b7f"/>
+<rect x="15" y="15" width="570" height="206" rx="8" fill="url(#grid)"/>
+<ellipse cx="300" cy="104" rx="270" ry="104" fill="url(#light)"/>
+<path d="M19 50V20h30 M551 20h30v30 M19 187v29h30 M551 216h30v-29" fill="none" stroke="#83a4ca" stroke-width="2"/>
+<path d="M157 104h93m100 0h93" stroke="url(#signal)" stroke-opacity=".65" stroke-dasharray="4 7"/>
+<g transform="translate(107 104)">
+  <circle r="51" fill="#0a1528" stroke="#486683"/>
+  <circle r="59" fill="none" stroke="#7690b7" stroke-opacity=".45" stroke-dasharray="2 6"/>
+  <circle cx="43" cy="-37" r="4" fill="#74d5dd"/>
+  <g fill="none" stroke="#a3e8e5" stroke-width="2.5" stroke-linejoin="round"><rect x="-22" y="-33" width="44" height="66" rx="8"/><path d="M-15-22H15V16H-15z M-6 24h12 M-10-13l6 5-6 5m10 1h8"/></g>
+</g>
+<g transform="translate(300 104)">
+  <circle r="51" fill="#0a1528" stroke="#486683"/>
+  <circle r="59" fill="none" stroke="#7690b7" stroke-opacity=".45" stroke-dasharray="2 6"/>
+  <circle cx="43" cy="-37" r="4" fill="#e5b06d"/>
+  <g fill="none" stroke="#e7c08f" stroke-width="2.5" stroke-linejoin="round"><path d="M-36 21h72M-31 8 0-25 31 8 0 28z M-31 8 0-3 31 8 M0-25v22m0 0v31"/><path d="m-16 16 16-19 16 19" opacity=".55"/></g>
+</g>
+<g transform="translate(493 104)">
+  <circle r="51" fill="#0a1528" stroke="#486683"/>
+  <circle r="59" fill="none" stroke="#7690b7" stroke-opacity=".45" stroke-dasharray="2 6"/>
+  <circle cx="43" cy="-37" r="4" fill="#74d5dd"/>
+  <g fill="none" stroke="#d3c5ff" stroke-width="2.5" stroke-linejoin="round"><rect x="-33" y="-25" width="66" height="47" rx="5"/><path d="M-33-14h66m-12 25-11-6m-15 0-10 6m18-6v-8"/><circle cx="3" cy="3" r="5"/><path d="M-11 31h22m-11-9v9"/></g>
+</g>
+<g fill="#c5d2eb" font-family="ui-monospace, monospace" font-size="17" letter-spacing="1.15" text-anchor="middle">
+<text x="107" y="197">01 // DEVICE</text>
+<text x="300" y="197">02 // PLAY</text>
+<text x="493" y="197">03 // AGENT</text>
+</g>
+</svg>

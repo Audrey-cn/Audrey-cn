@@ -1,123 +1,89 @@
 <div align="center">
 
-<img src="https://github.com/Audrey-cn.png?size=128" width="84" height="84" style="border-radius: 50%;" alt="Audrey-cn" />
+# Audrey’s Cyber Lab · 赛博折腾实验室
 
-# ⚡ Audrey 的赛博折腾实验室
+**只要有 CPU，就值得折腾点不讲道理的事。**
 
-**把 PS4 主机代码静态重编译进安卓手机 · 用旧手机搭 ~3 W 静音口袋服务器<br />打造本地优先自有算力 AI 桌面 · 用原生主机质感复活经典游戏**
+我把主机游戏搬上手机，让旧手机跑 Linux，也给 AI Agent 搭自己的工作台。<br>
+好玩的可以试玩，能跑的留下复现步骤。
 
-[**English**](README.md) · **简体中文**
+[**试玩原创游戏**][play] · [**看一次主机移植复盘**][port-log] · [**走进 Oria**][oria]<br>
+[English](README.md) · **简体中文**
 
-<br />
-
-[![Lab Status](https://img.shields.io/badge/实验室状态-持续出货中-10B981?style=for-the-badge)](#正在折腾的实验台)
-[![PS4 AOT](https://img.shields.io/badge/PS4_→_ARM64-AOT_%2B_Turnip_Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white)](https://github.com/Audrey-cn/srwog-md-android)
-[![BYOC Agents](https://img.shields.io/badge/BYOC-自有算力_AI_栈-6366F1?style=for-the-badge)](https://github.com/Audrey-cn/Oria)
-[![Pocket Linux](https://img.shields.io/badge/~3W-掌上_Linux_服务器-0EA5E9?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/Audrey-cn/omarchy-android)
-[![Game Ports](https://img.shields.io/badge/主机移植-4_座公开仓-F59E0B?style=for-the-badge)](https://github.com/Audrey-cn?tab=repositories&q=game-port)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/cyber-lab-mobile.svg">
+  <img src="assets/cyber-lab.svg" alt="三座实验台：设备、游戏、Agent" width="100%">
+</picture>
 
 </div>
+
+---
+
+## 01 / 游戏与主机移植
+
+**先玩一局。** [Indie Game Lab][games] 是三款原创单文件游戏：月面采集站、半夜扫地机和魔女猫球。可[直接玩][play]，下载单文件也能离线打开。
+
+**再看一台主机怎么装进口袋。** 在 [机战 OG：月之民][srw] 里，我把 PS4 游戏的执行路径移到 Android ARM64，试着让触摸能直接点中战术格，而不是在画面上盖一套手柄。下面是项目记录的实机画面；可玩构建另需自备游戏数据（BYOG）。
+
+[![《月之民》在 Android 设备上的战斗画面][srw-shot]][port-log]
+
+<details>
+<summary>同一实验台：浏览器主机移植、老安卓游戏复活</summary>
+
+- [奥丁领域][odin]：保留原生菜单的手绘层次，重做触控、手柄与键鼠切换。
+- [勇者斗恶龙：建造者][dqb]：把建造与挖掘的落点对齐，也把制作菜单做得更像在用主机。
+- [Retro Android Revival · 源码与文档][retro]：用真机功耗、帧率和昼夜场景做老游戏适配记录。
+
+</details>
+
+## 02 / Agent 工作台
+
+我想让 Agent 的执行**看得见、验得了**：谁做了什么、结果是什么、哪里需要我点头。
+
+- [**Oria · 光屿**][oria] 是我打开来工作的桌面。多个 Agent 可以并行，差异、测试和验证放在一起看。
+- [**Mirage / Agent Dispatch**][dispatch] 是模型接入和派工中心：按任务选资源，把回执收回来。
+- [**RPE Harness**][rpe] 做执行验收。[同题基准与原始记录][rpe-evidence]区分了配对题与扩展题。
+
+<details>
+<summary>同一实验台：可嵌入工具与 M1 本地推理</summary>
+
+- [Universal Agent Embedding Kit][uaek]：把上下文、任务路由和评测做成可嵌入的能力模块。
+- [Splash M1 Turbo][splash]：给 M1 上的本地推理做优化。[M1 Max 实测][splash-evidence]分别记录 JSON、64K Agent 会话与其他负载，不拿峰值代替实用速度。
+
+</details>
+
+## 03 / 旧硬件的新用法
+
+[**Omarchy Android**][omarchy]：把完整的 Linux 工作环境塞进一部安卓手机，合上工作界面之后，还能试着让它当口袋服务器。[CF-SV1][sv1] 和 [CF-SV9][sv9] 则是两台松下小本子的兼容性笔记，从触摸板写到睡眠和音频。
 
 ---
 
 ```yaml
 # $ cat ~/.audrey/lab_manifest.yml
-operator: Audrey (Audrey-cn)
-vibe:     系统极客 · 主机 AOT 移植 · AI Agent 架构师 · 硬件整活玩家
-now:      PS4→Android ARM64 AOT（月之民）× WebGL 主机移植 × Oria 光屿桌面 × M1 Max 97 tok/s Qwen4
-timeline: 2023–2024 提示词工程 → 2025 团队私仓工程化 → 2026 全面开源与跨平台主机移植
-motto: |
-  "只要有 CPU，就值得装点不讲道理的系统、
-   跑个主机静态重编译，或者塞一个单文件小游戏。"
-lab_rules:
-  - 零模拟器味 UX       # 拒绝满屏虚拟十字键，还原主机级原生质感与指哪点哪直触
-  - 证据优先与诚实边界  # 真机实测说话，自己红队自己的基准数据
-  - 硬件与数据主权自持  # 盘活闲置硬件，本地优先，零云端锁定
+operator: Audrey
+rules:
+  - 真机跑过，再下结论
+  - 测量条件和结果一起留档
+  - 能本地跑的，就把选择留给用户
 ```
 
----
+手边也有一台闲置设备？带上型号、系统和复现步骤来聊。
 
-## 🎮 近期主机移植 · 真机实拍直出
-
-<table>
-  <tr>
-    <td align="center" width="33.3%">
-      <a href="https://github.com/Audrey-cn/srwog-md-android">
-        <img src="https://raw.githubusercontent.com/Audrey-cn/srwog-md-android/main/docs/showcase/00_hero_lunar_battle.webp" alt="机战OG：月之民 Android ARM64 AOT" width="100%" />
-      </a><br />
-      <strong><a href="https://github.com/Audrey-cn/srwog-md-android">机战 OG：月之民</a></strong><br />
-      <sub>PS4 → Android ARM64 AOT · Turnip Vulkan · 14 MB APK</sub>
-    </td>
-    <td align="center" width="33.3%">
-      <a href="https://github.com/Audrey-cn/odin-sphere-port">
-        <img src="https://raw.githubusercontent.com/Audrey-cn/odin-sphere-port/main/docs/showcase/01_storybook_desktop.webp" alt="奥丁领域 WebGL 移植" width="100%" />
-      </a><br />
-      <strong><a href="https://github.com/Audrey-cn/odin-sphere-port">奥丁领域 WebGL 版</a></strong><br />
-      <sub>Three.js 60–120Hz · 原生香草社界面 · 5-tap CAS</sub>
-    </td>
-    <td align="center" width="33.3%">
-      <a href="https://github.com/Audrey-cn/dqb-port">
-        <img src="https://raw.githubusercontent.com/Audrey-cn/dqb-port/main/docs/showcase/00_hero_daylight_3d.webp" alt="创世小玩家 WebGL 移植" width="100%" />
-      </a><br />
-      <strong><a href="https://github.com/Audrey-cn/dqb-port">创世小玩家 WebGL 版</a></strong><br />
-      <sub>Three.js 60 帧体素光影 · 经典 DQ 命令窗 · 1,018 单测</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🧪 正在折腾的实验台
-
-### 🎮 实验台 01 · 主机移植、静态重编译与老游戏复活
-
-| 仓库 | 核心亮点 | 技术栈 |
-| :--- | :--- | :--- |
-| [**`srwog-md-android`**](https://github.com/Audrey-cn/srwog-md-android) | 🚀 **PS4 x86-64 → Android ARM64 AOT 静态重编译**（`M6.1` · 严格 BYOG）：魔改 `PS4Recomp` + `shadPS4` Vulkan，免 Root **Turnip 1.4.370** 双轨驱动、8 GiB 39-bit VA 内存空间、Zstd-19 `.zpsarc` + 720p 硬解 HEVC（`12 GB → 6.8 GB`，**14 MB** APK）、`<0.1 ms` 3D 地面直触、7 翼做旧冷蓝钢轮盘，随仓附带 **5 套通用移植 Skill**。 | `C / C++` `ARM64 AOT` `Vulkan` `Turnip` |
-| [**`odin-sphere-port`**](https://github.com/Audrey-cn/odin-sphere-port) | 🎨 **《奥丁领域》WebGL 高清跨端复刻**（`v2.5.2` · BYOG）：100% 复用原版香草社 `Interface` 菜单骨架、雕刻蓝宝石控制板、红蜡急救印章、5-tap CAS 画质增强与触屏/手柄/键鼠三态无缝切换。 | `JavaScript` `Three.js` `WebGL2` `CAS` |
-| [**`dqb-port`**](https://github.com/Audrey-cn/dqb-port) | 🧱 **《创世小玩家》WebGL 60 帧复刻**（`v2.4` · BYOG）：3D 日光体素光影、单层羊皮纸工坊（触屏自动隐藏键位提示）、290px 经典 DQ 深蓝金框命令窗，1,018 项自动化测试全绿。 | `TypeScript` `Three.js` `Vite` `Vitest` |
-| [**`retro-android-revival`**](https://github.com/Audrey-cn/retro-android-revival) | 🕹️ **Android 17 / Adreno 840 老手游复活与超低功耗工具箱**：**XCOM 1.7.0**（UE3 60/90 帧 + LTPO 智能降帧 **`9.53 W → 2.11 W`**、GLES2 CAS+ACES、体积 `-57%`）与 **Beat Da Beat 1.0.0**（零改库 IL2CPP 反射调试面板 **`2.29 W`**）—— 纯源码补丁与 AXML/Perfetto 工具，零游戏素材。 | `Android 17` `UE3 / IL2CPP` `GLES2` `Perfetto` |
-| [**`indie-game-lab`**](https://github.com/Audrey-cn/indie-game-lab) · [▶ **在线试玩**](https://audrey-cn.github.io/indie-game-lab/) | 🎲 零依赖、单 HTML 文件、100% 离线原创小游戏：**月面采集站**（WebGL2）、**半夜扫地机** `v0.9.0` 与 **魔女猫球** `v0.3.0`。 | `HTML5` `WebGL2` `Three.js` `Single-File` |
-
-### 🤖 实验台 02 · AI Agent 基础设施与本地推理
-
-| 仓库 | 核心亮点 | 技术栈 |
-| :--- | :--- | :--- |
-| [**`Oria`**](https://github.com/Audrey-cn/Oria) | 🪐 **Oria · 光屿** —— 本地优先 AI 智能体桌面与**自有算力（BYOC）Bot 电脑环境**：5 槽多引擎工作台 × 持续心跳 3D WebGL 桌面伴侣、三层自有副主机（本机 / Docker / 安卓口袋服务器）与受控自主进化 RSI。 | `Electron` `TypeScript` `React` `Python` `WebGL` |
-| [**`splash-m1-turbo`**](https://github.com/Audrey-cn/splash-m1-turbo) | ⚡ **Apple M1 全系 Metal 4 + ANE + 本地 MLX DFlash2 自蒸馏加速引擎**（`v1.8.0-m1-turbo`）：在 M1 Max 24 核上把 **Qwen4-35B-A3B（4.6-bit + 完整视觉 + 128K NVFP4 KV）** 从 26 tok/s 推升至 **97.2 tok/s** JSON / **65–72 tok/s** 64K 实战会话（首字 `0.2s`）。 | `Metal 4` `C++20` `ANE` `MLX` |
-| [**`agent-dispatch`**](https://github.com/Audrey-cn/agent-dispatch) | 🌌 **Mirage 桌面端 &amp; Agent Dispatch** —— 本地多协议大模型网关（OpenAI / Anthropic / Gemini）与独立 Agent 调度中心：5 大工程岗位专长派工、独立验收、内置 MCP 生图与 95%+ 缓存保护。 | `Electron` `TypeScript` `React` `MCP` |
-| [**`rpe-harness`**](https://github.com/Audrey-cn/rpe-harness) | ⚙️ **零常驻守护进程的可验证执行内核**（`v2.3.2` · 三端原生沙箱）：stdio MCP + 本地审批台、7 大内置合约；10 步大文件长线实测 **50/50 全绿 vs 原生 24/35**（**最高省 98% Token、提速 13×**）。 | `Python` `MCP` `Node.js` `SQLite` |
-| [**`universal-agent-embedding-kit`**](https://github.com/Audrey-cn/universal-agent-embedding-kit) | 🧬 模型无关、证据优先的嵌入式 Agent 工具箱：独立验真、自适应上下文、推理深度路由、缓存成本模型与跨平台红队基准测试。 | `Python` `LLM` `MCP` `Benchmarks` |
-
-### 📱 实验台 03 · 跨界系统与硬件整活
-
-| 仓库 | 核心亮点 | 技术栈 |
-| :--- | :--- | :--- |
-| [**`omarchy-android`**](https://github.com/Audrey-cn/omarchy-android) | 📱 **免 Root Ubuntu 24.04 ARM64 + Sway Wayland**：白天是装满 VS Code / Codex / Claude / Hermes 的随身 AI 工作站，夜间化身 **~3 W 静音、自带电池 UPS 的 24/7 口袋服务器**（Android 17 真机实测）。 | `Kotlin` `Ubuntu` `Wayland` `Tailscale` |
-| [**`cf-sv9-hackintosh`**](https://github.com/Audrey-cn/cf-sv9-hackintosh) | 🍎 松下 **CF-SV9**（i5-10310U）**macOS 14.7.7 Sonoma** 日用完全体 OpenCore 1.0.8 EFI（`v1.6.0` · 开启 SIP）：圆盘触控防误触、Type-C 一线通、合盖 S3 睡眠与自编译 **Intel SST DMIC** 阵列麦全通。 | `OpenCore` `ACPI` `IntelSSTDMIC` `macOS` |
-| [**`sv1-hackintosh`**](https://github.com/Audrey-cn/sv1-hackintosh) | 🍎 松下 **CF-SV1**（i5-1135G7 / Iris Xe 80EU）macOS 26 Tahoe + WhateverXe 工程库、AMI BIOS IFR 提取器与底层显核调研。 | `Python` `OpenCore` `BIOS/IFR` `macOS` |
-
-> 🔗 **跨实验台联动：** [`Oria`](https://github.com/Audrey-cn/Oria)（桌面端与多智能体编排） ↔ [`omarchy-android`](https://github.com/Audrey-cn/omarchy-android)（~3 W 静音口袋服务器） + [`rpe-harness`](https://github.com/Audrey-cn/rpe-harness)（确定性独立验真内核） + **5 套开源主机移植 Agent Skills**（内置于 [`srwog-md-android/skills`](https://github.com/Audrey-cn/srwog-md-android/tree/main/skills)）。
-
----
-
-## 🧭 演进脉络
-
-- **`2023 – 2024` · 提示词工程研究** — 深入探索结构化推理、提示词架构与纯大模型工作流的边界。
-- **`2025` · 团队私仓工程化研发** — 转向真实系统落地：内部 AI Agent 底座、自动化评测管线与跨端原型。
-- **`2026 – 至今` · 全面开源、自有算力栈与主机 AOT 移植** — 提炼并开源可验证执行内核、本地优先 AI 桌面、M1 Metal 4 推理加速、掌上 Linux 服务器及 PS4/WebGL/Android 主机移植全套方法论。
-
----
-
-## 🛠️ 常用装备
-
-- **系统与图形：** `C / C++20` · `ARM64 AOT` · `Vulkan / Turnip` · `Metal 4 / ANE` · `WebGL2 / Three.js` · `GLES2 / CAS`
-- **应用与工程：** `TypeScript` · `Python` · `Kotlin` · `Electron` · `React` · `Shell / Zsh`
-- **折腾平台：** `Android (ARM64 / proot / chroot)` · `Linux / Wayland` · `macOS / OpenCore` · `Docker` · `Tailscale`
-- **AI 技术栈：** `AI Coding Agents` · `Verifiable Execution (RPE)` · `MCP` · `Prompt Caching` · `MLX DFlash2` · `Bounded RSI`
-
----
-
-<div align="center">
-  <sub>🤝 <strong>开放协作：</strong> 所有公开仓库均热烈欢迎 <strong>Fork 二次开发、提 Issue 交流与提交 PR</strong>，欢迎一起折腾 ✨</sub>
-</div>
+[play]: https://audrey-cn.github.io/indie-game-lab/
+[port-log]: https://github.com/Audrey-cn/srwog-md-android/blob/main/docs/engineering/porting-retrospective.md
+[oria]: https://github.com/Audrey-cn/Oria
+[games]: https://github.com/Audrey-cn/indie-game-lab
+[srw]: https://github.com/Audrey-cn/srwog-md-android
+[srw-shot]: https://raw.githubusercontent.com/Audrey-cn/srwog-md-android/main/docs/showcase/00_hero_lunar_battle.webp
+[odin]: https://github.com/Audrey-cn/odin-sphere-port
+[dqb]: https://github.com/Audrey-cn/dqb-port
+[retro]: https://github.com/Audrey-cn/retro-android-revival#readme
+[dispatch]: https://github.com/Audrey-cn/agent-dispatch
+[rpe]: https://github.com/Audrey-cn/rpe-harness
+[rpe-evidence]: https://github.com/Audrey-cn/rpe-harness/blob/main/README.md#L92-L104
+[uaek]: https://github.com/Audrey-cn/universal-agent-embedding-kit
+[splash]: https://github.com/Audrey-cn/splash-m1-turbo
+[splash-evidence]: https://github.com/Audrey-cn/splash-m1-turbo/blob/m1-turbo/README.md#L20-L33
+[omarchy]: https://github.com/Audrey-cn/omarchy-android
+[sv1]: https://github.com/Audrey-cn/sv1-hackintosh
+[sv9]: https://github.com/Audrey-cn/cf-sv9-hackintosh
