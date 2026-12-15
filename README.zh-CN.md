@@ -59,12 +59,21 @@ motto: "硬件规格是建议，不是限制。"
       <sub>自有算力 · 多智能体 · 桌面伴侣 2.0</sub>
     </td>
     <td align="center" width="33.3%">
+      <a href="https://github.com/Audrey-cn/agent-dispatch">
+        <img src="assets/gallery/02_dispatch_zh.webp" alt="Mirage 桌面端与 Agent Dispatch 模型路由窗口" width="100%" />
+      </a><br />
+      <strong><a href="https://github.com/Audrey-cn/agent-dispatch">🌌 Mirage &amp; Agent Dispatch</a></strong><br />
+      <sub>多协议本地网关 · 分岗派工编排</sub>
+    </td>
+    <td align="center" width="33.3%">
       <a href="https://github.com/Audrey-cn/omarchy-android">
         <img src="assets/gallery/02_omarchy.webp" alt="Omarchy Android 手机实跑 Wayland Linux 桌面" width="100%" />
       </a><br />
       <strong><a href="https://github.com/Audrey-cn/omarchy-android">📱 Omarchy Android</a></strong><br />
       <sub>免 Root Ubuntu · Sway Wayland · ~3 W 服务器</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="33.3%">
       <a href="https://github.com/Audrey-cn/srwog-md-android">
         <img src="assets/gallery/03_srwog.webp" alt="机战 OG 月之民 PS4 静态重编译安卓真机画面" width="100%" />
@@ -72,8 +81,6 @@ motto: "硬件规格是建议，不是限制。"
       <strong><a href="https://github.com/Audrey-cn/srwog-md-android">🚀 机战 OG：月之民</a></strong><br />
       <sub>PS4 → ARM64 AOT · Turnip Vulkan · 14 MB APK</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="33.3%">
       <a href="https://github.com/Audrey-cn/odin-sphere-port">
         <img src="assets/gallery/04_odin.webp" alt="奥丁领域 WebGL 高清移植" width="100%" />
@@ -87,13 +94,6 @@ motto: "硬件规格是建议，不是限制。"
       </a><br />
       <strong><a href="https://github.com/Audrey-cn/dqb-port">🧱 创世小玩家 WebGL 版</a></strong><br />
       <sub>Three.js 60 帧体素光影 · 经典 DQ 命令窗</sub>
-    </td>
-    <td align="center" width="33.3%">
-      <a href="https://github.com/Audrey-cn/retro-android-revival">
-        <img src="assets/gallery/06_xcom.webp" alt="XCOM 内部敌人 Android 17 超低功耗复活" width="100%" />
-      </a><br />
-      <strong><a href="https://github.com/Audrey-cn/retro-android-revival">🕹️ XCOM · Android 17 复活</a></strong><br />
-      <sub>UE3 60/90 帧 · 2.11 W 超低功耗 · CAS</sub>
     </td>
   </tr>
 </table>

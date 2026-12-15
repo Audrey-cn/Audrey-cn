@@ -59,12 +59,21 @@ motto: "Hardware is a suggestion, not a limitation."
       <sub>BYOC · Multi-Agent · Desktop Companion</sub>
     </td>
     <td align="center" width="33.3%">
+      <a href="https://github.com/Audrey-cn/agent-dispatch">
+        <img src="assets/gallery/02_dispatch_en.webp" alt="Mirage Desktop and Agent Dispatch Window" width="100%" />
+      </a><br />
+      <strong><a href="https://github.com/Audrey-cn/agent-dispatch">🌌 Mirage &amp; Agent Dispatch</a></strong><br />
+      <sub>Multi-Protocol Gateway · Role-Routed Orchestrator</sub>
+    </td>
+    <td align="center" width="33.3%">
       <a href="https://github.com/Audrey-cn/omarchy-android">
         <img src="assets/gallery/02_omarchy.webp" alt="Omarchy Android Sway Wayland Desktop on Phone" width="100%" />
       </a><br />
       <strong><a href="https://github.com/Audrey-cn/omarchy-android">📱 Omarchy Android</a></strong><br />
       <sub>Rootless Ubuntu · Sway Wayland · ~3 W Server</sub>
     </td>
+  </tr>
+  <tr>
     <td align="center" width="33.3%">
       <a href="https://github.com/Audrey-cn/srwog-md-android">
         <img src="assets/gallery/03_srwog.webp" alt="SRW OG Moon Dwellers PS4 to Android ARM64 AOT" width="100%" />
@@ -72,8 +81,6 @@ motto: "Hardware is a suggestion, not a limitation."
       <strong><a href="https://github.com/Audrey-cn/srwog-md-android">🚀 SRW OG: Moon Dwellers</a></strong><br />
       <sub>PS4 → ARM64 AOT · Turnip Vulkan · 14 MB APK</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="33.3%">
       <a href="https://github.com/Audrey-cn/odin-sphere-port">
         <img src="assets/gallery/04_odin.webp" alt="Odin Sphere Leifthrasir WebGL Port" width="100%" />
@@ -87,13 +94,6 @@ motto: "Hardware is a suggestion, not a limitation."
       </a><br />
       <strong><a href="https://github.com/Audrey-cn/dqb-port">🧱 Dragon Quest Builders</a></strong><br />
       <sub>Three.js 60 FPS · Classic DQ Command UI</sub>
-    </td>
-    <td align="center" width="33.3%">
-      <a href="https://github.com/Audrey-cn/retro-android-revival">
-        <img src="assets/gallery/06_xcom.webp" alt="XCOM Enemy Within Android 17 Revival" width="100%" />
-      </a><br />
-      <strong><a href="https://github.com/Audrey-cn/retro-android-revival">🕹️ XCOM · Android 17 Revival</a></strong><br />
-      <sub>UE3 60/90 FPS · 2.11 W Ultra-Low Power · CAS</sub>
     </td>
   </tr>
 </table>
