@@ -37,36 +37,63 @@ philosophy:
 motto: "硬件规格是建议，不是限制。"
 ```
 
+<div align="center">
+
+| ⚡ `97.2 tok/s` | 🔋 `~3 W` | 🚀 `14 MB APK` | 🕹️ `2.11 W` |
+| :---: | :---: | :---: | :---: |
+| **M1 Max Qwen4-35B**<br /><sub>Metal 4 + ANE + MLX DFlash2</sub> | **24/7 口袋 Linux**<br /><sub>免 Root Android 17 + 电池 UPS</sub> | **PS4 → ARM64 AOT**<br /><sub>Turnip Vulkan · `<0.1 ms` 直触</sub> | **XCOM 60 帧复活**<br /><sub>Android 17 · 较原版降功耗 `78%`</sub> |
+
+</div>
+
 ---
 
-## ✨ 精选真机实拍
+## ✨ 实机视觉画廊（六宫格直出）
 
 <table>
   <tr>
     <td align="center" width="33.3%">
       <a href="https://github.com/Audrey-cn/Oria">
-        <img src="https://raw.githubusercontent.com/Audrey-cn/Oria/master/docs/assets/oria-release-workbench.webp" alt="Oria 光屿本地优先 AI 桌面" width="100%" />
+        <img src="assets/gallery/01_oria_zh.webp" alt="Oria 光屿本地优先 AI 桌面伴侣" width="100%" />
       </a><br />
       <strong><a href="https://github.com/Audrey-cn/Oria">🪐 Oria · 光屿 AI 桌面</a></strong><br />
-      <sub>自有算力 · 多智能体 · 受控自主进化</sub>
+      <sub>自有算力 · 多智能体 · 桌面伴侣 2.0</sub>
     </td>
     <td align="center" width="33.3%">
       <a href="https://github.com/Audrey-cn/omarchy-android">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Audrey-cn/omarchy-android/main/docs/assets/omarchy-cover-dark.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Audrey-cn/omarchy-android/main/docs/assets/omarchy-cover-light.webp" />
-          <img src="https://raw.githubusercontent.com/Audrey-cn/omarchy-android/main/docs/assets/omarchy-cover-dark.webp" alt="Omarchy Android ~3 W 口袋服务器" width="100%" />
-        </picture>
+        <img src="assets/gallery/02_omarchy.webp" alt="Omarchy Android 手机实跑 Wayland Linux 桌面" width="100%" />
       </a><br />
       <strong><a href="https://github.com/Audrey-cn/omarchy-android">📱 Omarchy Android</a></strong><br />
-      <sub>~3 W 口袋服务器 · 免 Root Ubuntu · Wayland</sub>
+      <sub>免 Root Ubuntu · Sway Wayland · ~3 W 服务器</sub>
     </td>
     <td align="center" width="33.3%">
       <a href="https://github.com/Audrey-cn/srwog-md-android">
-        <img src="https://raw.githubusercontent.com/Audrey-cn/srwog-md-android/main/docs/showcase/00_hero_lunar_battle.webp" alt="机战 OG 月之民 PS4 静态重编译" width="100%" />
+        <img src="assets/gallery/03_srwog.webp" alt="机战 OG 月之民 PS4 静态重编译安卓真机画面" width="100%" />
       </a><br />
       <strong><a href="https://github.com/Audrey-cn/srwog-md-android">🚀 机战 OG：月之民</a></strong><br />
-      <sub>PS4 → Android ARM64 AOT · Turnip Vulkan · 14 MB APK</sub>
+      <sub>PS4 → ARM64 AOT · Turnip Vulkan · 14 MB APK</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33.3%">
+      <a href="https://github.com/Audrey-cn/odin-sphere-port">
+        <img src="assets/gallery/04_odin.webp" alt="奥丁领域 WebGL 高清移植" width="100%" />
+      </a><br />
+      <strong><a href="https://github.com/Audrey-cn/odin-sphere-port">🎨 奥丁领域 WebGL 版</a></strong><br />
+      <sub>Three.js 60–120Hz · 原生香草社界面 · CAS</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="https://github.com/Audrey-cn/dqb-port">
+        <img src="assets/gallery/05_dqb.webp" alt="创世小玩家 WebGL 60 帧体素移植" width="100%" />
+      </a><br />
+      <strong><a href="https://github.com/Audrey-cn/dqb-port">🧱 创世小玩家 WebGL 版</a></strong><br />
+      <sub>Three.js 60 帧体素光影 · 经典 DQ 命令窗</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="https://github.com/Audrey-cn/retro-android-revival">
+        <img src="assets/gallery/06_xcom.webp" alt="XCOM 内部敌人 Android 17 超低功耗复活" width="100%" />
+      </a><br />
+      <strong><a href="https://github.com/Audrey-cn/retro-android-revival">🕹️ XCOM · Android 17 复活</a></strong><br />
+      <sub>UE3 60/90 帧 · 2.11 W 超低功耗 · CAS</sub>
     </td>
   </tr>
 </table>

@@ -37,36 +37,63 @@ philosophy:
 motto: "Hardware is a suggestion, not a limitation."
 ```
 
+<div align="center">
+
+| ⚡ `97.2 tok/s` | 🔋 `~3 W` | 🚀 `14 MB APK` | 🕹️ `2.11 W` |
+| :---: | :---: | :---: | :---: |
+| **M1 Max Qwen4-35B**<br /><sub>Metal 4 + ANE + MLX DFlash2</sub> | **24/7 Pocket Linux**<br /><sub>Rootless Android 17 + Battery UPS</sub> | **PS4 → ARM64 AOT**<br /><sub>Turnip Vulkan · `<0.1 ms` Direct Touch</sub> | **XCOM 60 FPS Revival**<br /><sub>Android 17 · `−78%` Power vs Stock</sub> |
+
+</div>
+
 ---
 
-## ✨ Featured Real-Hardware Captures
+## ✨ Real-Hardware Showcase Gallery
 
 <table>
   <tr>
     <td align="center" width="33.3%">
       <a href="https://github.com/Audrey-cn/Oria">
-        <img src="https://raw.githubusercontent.com/Audrey-cn/Oria/master/docs/assets/oria-release-workbench.webp" alt="Oria Local-First AI Desktop" width="100%" />
+        <img src="assets/gallery/01_oria_en.webp" alt="Oria Local-First AI Desktop Companion" width="100%" />
       </a><br />
       <strong><a href="https://github.com/Audrey-cn/Oria">🪐 Oria · AI Agent Desktop</a></strong><br />
-      <sub>BYOC · Multi-Agent · Bounded RSI</sub>
+      <sub>BYOC · Multi-Agent · Desktop Companion</sub>
     </td>
     <td align="center" width="33.3%">
       <a href="https://github.com/Audrey-cn/omarchy-android">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Audrey-cn/omarchy-android/main/docs/assets/omarchy-cover-dark.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Audrey-cn/omarchy-android/main/docs/assets/omarchy-cover-light.webp" />
-          <img src="https://raw.githubusercontent.com/Audrey-cn/omarchy-android/main/docs/assets/omarchy-cover-dark.webp" alt="Omarchy Android ~3 W Pocket Server" width="100%" />
-        </picture>
+        <img src="assets/gallery/02_omarchy.webp" alt="Omarchy Android Sway Wayland Desktop on Phone" width="100%" />
       </a><br />
       <strong><a href="https://github.com/Audrey-cn/omarchy-android">📱 Omarchy Android</a></strong><br />
-      <sub>~3 W Pocket Server · Rootless Ubuntu · Wayland</sub>
+      <sub>Rootless Ubuntu · Sway Wayland · ~3 W Server</sub>
     </td>
     <td align="center" width="33.3%">
       <a href="https://github.com/Audrey-cn/srwog-md-android">
-        <img src="https://raw.githubusercontent.com/Audrey-cn/srwog-md-android/main/docs/showcase/00_hero_lunar_battle.webp" alt="SRW OG Moon Dwellers PS4 to Android ARM64 AOT" width="100%" />
+        <img src="assets/gallery/03_srwog.webp" alt="SRW OG Moon Dwellers PS4 to Android ARM64 AOT" width="100%" />
       </a><br />
       <strong><a href="https://github.com/Audrey-cn/srwog-md-android">🚀 SRW OG: Moon Dwellers</a></strong><br />
-      <sub>PS4 → Android ARM64 AOT · Turnip Vulkan · 14 MB APK</sub>
+      <sub>PS4 → ARM64 AOT · Turnip Vulkan · 14 MB APK</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33.3%">
+      <a href="https://github.com/Audrey-cn/odin-sphere-port">
+        <img src="assets/gallery/04_odin.webp" alt="Odin Sphere Leifthrasir WebGL Port" width="100%" />
+      </a><br />
+      <strong><a href="https://github.com/Audrey-cn/odin-sphere-port">🎨 Odin Sphere WebGL</a></strong><br />
+      <sub>Three.js 60–120Hz · Native Vanillaware UI · CAS</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="https://github.com/Audrey-cn/dqb-port">
+        <img src="assets/gallery/05_dqb.webp" alt="Dragon Quest Builders WebGL 60FPS Port" width="100%" />
+      </a><br />
+      <strong><a href="https://github.com/Audrey-cn/dqb-port">🧱 Dragon Quest Builders</a></strong><br />
+      <sub>Three.js 60 FPS · Classic DQ Command UI</sub>
+    </td>
+    <td align="center" width="33.3%">
+      <a href="https://github.com/Audrey-cn/retro-android-revival">
+        <img src="assets/gallery/06_xcom.webp" alt="XCOM Enemy Within Android 17 Revival" width="100%" />
+      </a><br />
+      <strong><a href="https://github.com/Audrey-cn/retro-android-revival">🕹️ XCOM · Android 17 Revival</a></strong><br />
+      <sub>UE3 60/90 FPS · 2.11 W Ultra-Low Power · CAS</sub>
     </td>
   </tr>
 </table>
