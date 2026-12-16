@@ -4,16 +4,13 @@
 
 # ⚡ Audrey's Cyber Lab
 
-**Building local-first BYOC AI agent desktops, turning idle phones into ~3 W pocket Linux servers,<br />pushing M1 Max local inference to 97.2 tok/s, and recompiling PS4 classics to Android ARM64.**
+**I give spare devices new jobs, and I write tests for an AI's “done.”**<br />Local-first agent desktops · a ~3 W phone-turned-Linux server · verifiable execution · console ports that run on Android
 
 **English** · [**简体中文**](README.zh-CN.md)
 
 <br />
 
-[![Lab Status](https://img.shields.io/badge/Lab_Status-Shipping-10B981?style=for-the-badge)](#-active-lab-benches)
-[![BYOC Agents](https://img.shields.io/badge/BYOC-AI_Agent_Stack-6366F1?style=for-the-badge)](https://github.com/Audrey-cn/Oria)
-[![Pocket Linux](https://img.shields.io/badge/ARM64-Pocket_Linux_Server-0EA5E9?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/Audrey-cn/omarchy-android)
-[![PS4 AOT](https://img.shields.io/badge/PS4_→_ARM64-AOT_%2B_Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white)](https://github.com/Audrey-cn/srwog-md-android)
+[**Start here ↓**](#-start-here-in-10-minutes) · [Receipts](#-receipts-not-claims) · [Lab benches](#-active-lab-benches) · [Lab log](#-lab-log) · [Report a device](https://github.com/Audrey-cn/omarchy-android/issues/new?template=device_report.yml)
 
 </div>
 
@@ -22,20 +19,27 @@
 ```yaml
 # $ cat ~/.audrey/lab_manifest.yml
 operator: Audrey (Audrey-cn)
-identity: Systems hacker · AI infrastructure builder · Hardware tinkerer
+focus:    local-first AI tools · verifiable agent delivery · old-hardware revival
 
-lab:
-  agents:   Local-first AI desktops · Verifiable execution · M1 Metal 4 inference
-  systems:  ~3 W pocket Linux servers · Hackintosh · Hardware enablement
-  ports:    PS4 → ARM64 AOT · Vulkan / Turnip · WebGL console & browser games
-
-philosophy:
+rules:
   - Own your compute and your data.
-  - Benchmark on real hardware, link the receipts, and ship what survives contact.
-  - Make the unlikely feel native.
-
-motto: "Hardware is a suggestion, not a limitation."
+  - Every number links to a receipt you can re-run or inspect.
+  - Say what was measured, on what hardware, and what was not.
 ```
+
+## 🚀 Start here in 10 minutes
+
+| If you have… | Do this | You will see |
+| :--- | :--- | :--- |
+| **A laptop only** | Run the offline [CI retry replay](https://github.com/Audrey-cn/Oria/blob/master/docs/demo/ci-retries/README.md#build-0069) in [**Oria**](https://github.com/Audrey-cn/Oria) | An agent's “success” checked against the evidence it left behind. No API key |
+| **An agent workflow** | Read the [**RPE** benchmark](https://github.com/Audrey-cn/rpe-harness/blob/main/reports/v2.3.2/long-horizon-benchmark/README.md) | `35/35` vs `24/35` on shared long-horizon steps, with the method and caveats |
+| **A spare Android phone** | Follow the [**Omarchy** install guide](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/initial-install.md#english) | A rootless Ubuntu + Sway desktop; the [device report](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh) shows a fresh USB SSH after 623 s asleep |
+
+---
+
+## 🧾 Receipts, not claims
+
+*Each figure is one measurement on named hardware. Click through for conditions.*
 
 <div align="center">
 

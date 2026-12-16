@@ -4,16 +4,13 @@
 
 # ⚡ Audrey 的赛博折腾实验室
 
-**打造本地优先自有算力 AI 桌面 · 用旧手机搭 ~3 W 静音口袋服务器<br />把 M1 Max 本地推理压榨到 97.2 tok/s · 把 PS4 经典大作静态重编译进安卓手机**
+**我给旧设备找新工作，也给 AI 的“完成了”写测试。**<br />本地优先的 Agent 桌面 · ~3 W 手机变身 Linux 服务器 · 可验证执行 · 跑在安卓上的主机移植
 
 [**English**](README.md) · **简体中文**
 
 <br />
 
-[![Lab Status](https://img.shields.io/badge/实验室状态-持续出货中-10B981?style=for-the-badge)](#-正在折腾的实验台)
-[![BYOC Agents](https://img.shields.io/badge/BYOC-自有算力_AI_栈-6366F1?style=for-the-badge)](https://github.com/Audrey-cn/Oria)
-[![Pocket Linux](https://img.shields.io/badge/ARM64-掌上_Linux_服务器-0EA5E9?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/Audrey-cn/omarchy-android)
-[![PS4 AOT](https://img.shields.io/badge/PS4_→_ARM64-AOT_%2B_Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white)](https://github.com/Audrey-cn/srwog-md-android)
+[**从这里开始 ↓**](#-十分钟上手) · [实测记录](#-数字背后的凭据) · [实验台](#-正在折腾的实验台) · [实验日志](#-实验日志) · [提交真机报告](https://github.com/Audrey-cn/omarchy-android/issues/new?template=device_report.yml)
 
 </div>
 
@@ -22,20 +19,27 @@
 ```yaml
 # $ cat ~/.audrey/lab_manifest.yml
 operator: Audrey (Audrey-cn)
-identity: 系统极客 · AI 基础设施开发者 · 硬件折腾玩家
+focus:    本地优先 AI 工具 · 可验证的 Agent 交付 · 旧硬件复活
 
-lab:
-  agents:   本地优先 AI 桌面 · 可验证执行 · M1 Metal 4 推理加速
-  systems:  ~3 W 口袋 Linux 服务器 · 黑苹果 · 硬件适配
-  ports:    PS4 → ARM64 静态重编译 · Vulkan / Turnip · WebGL 主机移植与浏览器游戏
-
-philosophy:
+rules:
   - 算力和数据，掌握在自己手里。
-  - 真机实测，公开记录，也留出可亲自核对的入口。
-  - 把本不该跑起来的东西，做到像原生一样。
-
-motto: "硬件规格是建议，不是限制。"
+  - 每个数字都能点进去，复跑或核对。
+  - 写清在什么硬件上测的、测了什么、没测什么。
 ```
+
+## 🚀 十分钟上手
+
+| 你手边有 | 这样做 | 你会看到 |
+| :--- | :--- | :--- |
+| **只有一台电脑** | 在 [**Oria**](https://github.com/Audrey-cn/Oria) 里跑离线的 [CI 重试回放](https://github.com/Audrey-cn/Oria/blob/master/docs/demo/ci-retries/README.zh-CN.md) | Agent 的“成功”如何对照它留下的证据被核对，无需 API 密钥 |
+| **一套 Agent 工作流** | 读 [**RPE** 评测记录](https://github.com/Audrey-cn/rpe-harness/blob/main/reports/v2.3.2/long-horizon-benchmark/README.md) | 共享长程步骤 `35/35` 对 `24/35`，附方法与限制 |
+| **一台闲置安卓手机** | 按 [**Omarchy** 安装指南](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/initial-install.md) 操作 | 免 Root 的 Ubuntu + Sway 桌面；[真机报告](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh)记录了熄屏 623 秒后重新 USB SSH 成功 |
+
+---
+
+## 🧾 数字背后的凭据
+
+*每个数字都是在具名硬件上的一次实测，点进去看测试条件。*
 
 <div align="center">
 
