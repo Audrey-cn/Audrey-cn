@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/Audrey-cn.png?size=128" width="84" height="84" style="border-radius: 50%;" alt="Audrey-cn" />
+<img src="assets/lab/sunset.svg" width="30%" height="112" align="middle" alt="" /><a href="https://github.com/Audrey-cn"><img src="https://github.com/Audrey-cn.png?size=128" width="112" height="112" align="middle" alt="Audrey-cn" /></a><img src="assets/lab/workbench.svg" width="30%" height="112" align="middle" alt="" />
 
 # ⚡ Audrey's Cyber Lab
 
@@ -52,8 +52,8 @@ motto: "Hardware is a suggestion, not a limitation."
 <table>
   <tr>
     <td align="center" width="33.3%">
-      <a href="https://github.com/Audrey-cn/Oria">
-        <img src="assets/gallery/01_oria_en.webp" alt="Oria Local-First AI Desktop Companion" width="100%" />
+      <a href="assets/live/oria-background-task.gif" title="Oria early Electron recording · background task and review">
+        <img src="assets/live/oria-background-task.gif" alt="Oria early Electron recording · background task and review" width="100%" />
       </a><br />
       <strong><a href="https://github.com/Audrey-cn/Oria">🪐 Oria · AI Agent Desktop</a></strong><br />
       <sub>BYOC · Multi-Agent Worktrees · <a href="https://github.com/Audrey-cn/Oria/blob/master/docs/demo/ci-retries/README.md#build-0069">Offline CI Replay</a></sub>
@@ -66,8 +66,8 @@ motto: "Hardware is a suggestion, not a limitation."
       <sub>Multi-Protocol Gateway · Role-Routed Orchestrator</sub>
     </td>
     <td align="center" width="33.3%">
-      <a href="https://github.com/Audrey-cn/omarchy-android">
-        <img src="assets/gallery/02_omarchy.webp" alt="Omarchy Android Sway Wayland Desktop on Phone" width="100%" />
+      <a href="assets/live/omarchy.gif" title="Omarchy on Android · app grid and menu">
+        <img src="assets/live/omarchy.gif" alt="Omarchy on Android · app grid and menu" width="100%" />
       </a><br />
       <strong><a href="https://github.com/Audrey-cn/omarchy-android">📱 Omarchy Android</a></strong><br />
       <sub>Rootless Ubuntu · Sway Wayland · <a href="https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh">Device Report</a></sub>
@@ -112,6 +112,15 @@ motto: "Hardware is a suggestion, not a limitation."
 | [**`rpe-harness`**](https://github.com/Audrey-cn/rpe-harness) | ⚙️ **Zero-Daemon Verifiable Execution Kernel** (`v2.3.2`): stdio MCP + local Approval Inbox for deterministic file operations — **35/35 vs 24/35** direct output on shared long-horizon steps ([Benchmark](https://github.com/Audrey-cn/rpe-harness/blob/main/reports/v2.3.2/long-horizon-benchmark/README.md) · [SQLite lock fix](https://github.com/Audrey-cn/rpe-harness/pull/4)). | `Python` `MCP` `Node.js` `SQLite` |
 | [**`universal-agent-embedding-kit`**](https://github.com/Audrey-cn/universal-agent-embedding-kit) | 🧬 Model-agnostic, embeddable agent kit: strict output verification, adaptive context, effort routing, cache-aware cost model &amp; recorded [capability runs](https://github.com/Audrey-cn/universal-agent-embedding-kit/blob/main/benchmarks/results/capability-runs/mimo_code-capability-run.json). | `Python` `LLM` `MCP` `Benchmarks` |
 
+<details>
+<summary>⚙️ RPE v2.4.2 recording · Review and run CSV deduplication</summary>
+
+<div align="center">
+  <a href="assets/live/rpe.gif"><img src="assets/live/rpe.gif" width="820" alt="⚙️ RPE v2.4.2 recording · Review and run CSV deduplication" /></a>
+</div>
+
+</details>
+
 ### 📱 Bench 02 · Systems &amp; Hardware Tinkering
 
 | Experiment | What's cooking | Tech |
@@ -154,3 +163,8 @@ motto: "Hardware is a suggestion, not a limitation."
 <div align="center">
   <sub>🤝 <strong>Open Collaboration:</strong> Forks, Issues, PRs, and <a href="https://github.com/Audrey-cn/omarchy-android/issues/new?template=device_report.yml">real-device test reports</a> are warmly welcomed across all public repositories.</sub>
 </div>
+
+```console
+audrey@lab:~$ shutdown now
+Permission denied: One more idea.
+```

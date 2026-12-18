@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/Audrey-cn.png?size=128" width="84" height="84" style="border-radius: 50%;" alt="Audrey-cn" />
+<img src="assets/lab/sunset.svg" width="30%" height="112" align="middle" alt="" /><a href="https://github.com/Audrey-cn"><img src="https://github.com/Audrey-cn.png?size=128" width="112" height="112" align="middle" alt="Audrey-cn" /></a><img src="assets/lab/workbench.svg" width="30%" height="112" align="middle" alt="" />
 
 # ⚡ Audrey 的赛博折腾实验室
 
@@ -52,8 +52,8 @@ motto: "硬件规格是建议，不是限制。"
 <table>
   <tr>
     <td align="center" width="33.3%">
-      <a href="https://github.com/Audrey-cn/Oria/blob/master/README.zh-CN.md">
-        <img src="assets/gallery/01_oria_zh.webp" alt="Oria 光屿本地优先 AI 桌面伴侣" width="100%" />
+      <a href="assets/live/oria-background-task-zh.gif" title="Oria 早期 Electron 实录 · 后台任务与签收">
+        <img src="assets/live/oria-background-task-zh.gif" alt="Oria 早期 Electron 实录 · 后台任务与签收" width="100%" />
       </a><br />
       <strong><a href="https://github.com/Audrey-cn/Oria/blob/master/README.zh-CN.md">🪐 Oria · 光屿 AI 桌面</a></strong><br />
       <sub>自有算力 · 多智能体并行 · <a href="https://github.com/Audrey-cn/Oria/blob/master/docs/demo/ci-retries/README.zh-CN.md#build-0069">离线复现演示</a></sub>
@@ -66,8 +66,8 @@ motto: "硬件规格是建议，不是限制。"
       <sub>多协议本地网关 · 分岗派工编排</sub>
     </td>
     <td align="center" width="33.3%">
-      <a href="https://github.com/Audrey-cn/omarchy-android/blob/main/README.zh-CN.md">
-        <img src="assets/gallery/02_omarchy.webp" alt="Omarchy Android 手机实跑 Wayland Linux 桌面" width="100%" />
+      <a href="assets/live/omarchy.gif" title="Omarchy 真机实录 · 应用网格与主菜单">
+        <img src="assets/live/omarchy.gif" alt="Omarchy 真机实录 · 应用网格与主菜单" width="100%" />
       </a><br />
       <strong><a href="https://github.com/Audrey-cn/omarchy-android/blob/main/README.zh-CN.md">📱 Omarchy Android</a></strong><br />
       <sub>免 Root Ubuntu · Sway Wayland · <a href="https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh">实测记录</a></sub>
@@ -112,6 +112,15 @@ motto: "硬件规格是建议，不是限制。"
 | [**`rpe-harness`**](https://github.com/Audrey-cn/rpe-harness/blob/main/README.zh-CN.md) | ⚙️ **零常驻守护进程的可验证执行内核**（`v2.3.2`）：stdio MCP + 本地审批台，把文件操作变成可核对的确定性步骤；五轮共享步骤实测 **35/35 vs 原生 24/35**（[评测记录](https://github.com/Audrey-cn/rpe-harness/blob/main/reports/v2.3.2/long-horizon-benchmark/README.md) · [SQLite 锁冲突修复](https://github.com/Audrey-cn/rpe-harness/pull/4)）。 | `Python` `MCP` `Node.js` `SQLite` |
 | [**`universal-agent-embedding-kit`**](https://github.com/Audrey-cn/universal-agent-embedding-kit/blob/main/README.zh.md) | 🧬 模型无关、证据优先的嵌入式 Agent 工具箱：严格结果验真、自适应上下文、推理深度路由、缓存成本模型与完整[评测日志](https://github.com/Audrey-cn/universal-agent-embedding-kit/blob/main/benchmarks/results/capability-runs/mimo_code-capability-run.json)。 | `Python` `LLM` `MCP` `Benchmarks` |
 
+<details>
+<summary>⚙️ RPE v2.4.2 实机录屏 · 审批并执行 CSV 去重</summary>
+
+<div align="center">
+  <a href="assets/live/rpe.gif"><img src="assets/live/rpe.gif" width="820" alt="⚙️ RPE v2.4.2 实机录屏 · 审批并执行 CSV 去重" /></a>
+</div>
+
+</details>
+
 ### 📱 实验台 02 · 跨界系统与硬件整活
 
 | 仓库 | 核心亮点 | 技术栈 |
@@ -154,3 +163,8 @@ motto: "硬件规格是建议，不是限制。"
 <div align="center">
   <sub>🤝 <strong>开放协作：</strong> 所有公开仓库均欢迎 <strong>Fork 二次开发、提 Issue / PR</strong>，也欢迎提交 <a href="https://github.com/Audrey-cn/omarchy-android/issues/new?template=device_report.yml">Omarchy 真机复测报告</a>，一起折腾 ✨</sub>
 </div>
+
+```console
+audrey@lab:~$ shutdown now
+Permission denied: 还有一个想法没试。
+```
