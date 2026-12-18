@@ -1,110 +1,148 @@
 <div align="center">
 
-<img src="https://github.com/Audrey-cn.png?size=128" width="84" height="84" style="border-radius: 50%;" alt="Audrey-cn" />
+<img src="assets/lab/sunset.svg" width="30%" height="112" align="middle" alt="" /><a href="https://github.com/Audrey-cn"><img src="https://github.com/Audrey-cn.png?size=128" width="112" height="112" align="middle" alt="Audrey-cn" /></a><img src="assets/lab/workbench.svg" width="30%" height="112" align="middle" alt="" />
 
-# ⚡ Audrey 的赛博折腾实验室
+## ⚡ Audrey 的赛博折腾实验室
 
-**我给旧设备找新工作，也给 AI 的“完成了”写测试。**<br />本地优先的 Agent 桌面 · ~3 W 手机变身 Linux 服务器 · 可验证执行 · 跑在安卓上的主机移植
+**硬件规格是建议，不是限制。**
 
-[**English**](README.md) · **简体中文**
+AI 说「搞定了」。我给它写了套验收系统。<br />
+旧手机申请退休。我给它装了 Ubuntu。<br />
+至于把 PS4 游戏搬上安卓？没人说不行啊。
 
-<br />
+<a href="#-正在折腾的实验台"><img src="assets/lab/tag-zh0.svg" width="154" alt="实验室 · 持续出货中" /></a>
+<a href="https://github.com/Audrey-cn/Oria"><img src="assets/lab/tag-zh1.svg" width="154" alt="BYOC · 自有算力" /></a>
+<a href="https://github.com/Audrey-cn/omarchy-android"><img src="assets/lab/tag-zh2.svg" width="154" alt="ARM64 · 掌上 Linux" /></a>
+<a href="https://github.com/Audrey-cn/srwog-md-android"><img src="assets/lab/tag-zh3.svg" width="154" alt="PS4 · 静态重编译" /></a>
 
-[**从这里开始 ↓**](#-十分钟上手) · [实测记录](#-数字背后的凭据) · [实验台](#-正在折腾的实验台) · [实验日志](#-实验日志) · [提交真机报告](https://github.com/Audrey-cn/omarchy-android/issues/new?template=device_report.yml)
-
-</div>
-
----
-
-```yaml
-# $ cat ~/.audrey/lab_manifest.yml
-operator: Audrey (Audrey-cn)
-focus:    本地优先 AI 工具 · 可验证的 Agent 交付 · 旧硬件复活
-
-rules:
-  - 算力和数据，掌握在自己手里。
-  - 每个数字都能点进去，复跑或核对。
-  - 写清在什么硬件上测的、测了什么、没测什么。
-```
-
-## 🚀 十分钟上手
-
-| 你手边有 | 这样做 | 你会看到 |
-| :--- | :--- | :--- |
-| **只有一台电脑** | 在 [**Oria**](https://github.com/Audrey-cn/Oria) 里跑离线的 [CI 重试回放](https://github.com/Audrey-cn/Oria/blob/master/docs/demo/ci-retries/README.zh-CN.md) | Agent 的“成功”如何对照它留下的证据被核对，无需 API 密钥 |
-| **一套 Agent 工作流** | 读 [**RPE** 评测记录](https://github.com/Audrey-cn/rpe-harness/blob/main/reports/v2.3.2/long-horizon-benchmark/README.md) | 共享长程步骤 `35/35` 对 `24/35`，附方法与限制 |
-| **一台闲置安卓手机** | 按 [**Omarchy** 安装指南](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/initial-install.md) 操作 | 免 Root 的 Ubuntu + Sway 桌面；[真机报告](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh)记录了熄屏 623 秒后重新 USB SSH 成功 |
-
----
-
-## 🧾 数字背后的凭据
-
-*每个数字都是在具名硬件上的一次实测，点进去看测试条件。*
-
-<div align="center">
-
-| ⚡ [`97.2 tok/s`](https://github.com/Audrey-cn/splash-m1-turbo/blob/m1-turbo/M1_MAX_TURBO_GUIDE.md) | 📱 [`623s 熄屏 SSH`](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh) | 🚀 [`14 MB APK`](https://github.com/Audrey-cn/srwog-md-android) | 🕹️ [`2.11 W`](https://github.com/Audrey-cn/retro-android-revival) |
-| :---: | :---: | :---: | :---: |
-| **M1 Max · Qwen4-35B**<br /><sub>Metal 4 + ANE · 64K `65–72 tok/s`</sub> | **掌上 Linux 服务器**<br /><sub>免 Root 安卓 · 锁屏实测重连</sub> | **PS4 → ARM64 AOT**<br /><sub>Turnip Vulkan · `<0.1 ms` 直触</sub> | **XCOM 60 帧复活**<br /><sub>Android 17 · 较原版降功耗 `78%`</sub> |
+[English](README.md) · **中文**　[AI](#-ai-说搞定了让我看看) · [系统](#-旧手机没退休m1-也没闲着) · [移植](#-手机跑-ps4手柄呢) · [实验台](#-正在折腾的实验台) · [日志](#-事情是怎么逐渐失控的)
 
 </div>
 
----
+## 🤖 AI 说搞定了？让我看看。
 
-## ✨ 实机视觉画廊（六宫格直出）
+**[Oria · 光屿](https://github.com/Audrey-cn/Oria/blob/master/README.zh-CN.md)** 是我给自己做的 AI 桌面。几个智能体可以同时改代码，各用一份 Git 工作区。我最后只问一句，**你到底改了哪几行？**
 
 <table>
   <tr>
-    <td align="center" width="33.3%">
-      <a href="https://github.com/Audrey-cn/Oria/blob/master/README.zh-CN.md">
-        <img src="assets/gallery/01_oria_zh.webp" alt="Oria 光屿本地优先 AI 桌面伴侣" width="100%" />
+    <td align="center" width="58%">
+      <a href="assets/live/oria-background-task-zh.gif">
+        <img title="点击查看 ParcelKit 早期实机录屏" src="assets/live/oria-background-task-zh.gif" alt="Oria 早期 Electron 实录 · ParcelKit 后台测试与签收" width="100%" />
       </a><br />
       <strong><a href="https://github.com/Audrey-cn/Oria/blob/master/README.zh-CN.md">🪐 Oria · 光屿 AI 桌面</a></strong><br />
       <sub>自有算力 · 多智能体并行 · <a href="https://github.com/Audrey-cn/Oria/blob/master/docs/demo/ci-retries/README.zh-CN.md#build-0069">离线复现演示</a></sub>
     </td>
-    <td align="center" width="33.3%">
+    <td align="center" width="42%">
       <a href="https://github.com/Audrey-cn/agent-dispatch">
-        <img src="assets/gallery/02_dispatch_zh.webp" alt="Mirage 桌面端与 Agent Dispatch 模型路由窗口" width="100%" />
+        <img src="assets/gallery/02_dispatch_zh.webp" alt="Agent Dispatch 项目封面" width="100%" />
       </a><br />
-      <strong><a href="https://github.com/Audrey-cn/agent-dispatch">🌌 Mirage &amp; Agent Dispatch</a></strong><br />
-      <sub>多协议本地网关 · 分岗派工编排</sub>
-    </td>
-    <td align="center" width="33.3%">
-      <a href="https://github.com/Audrey-cn/omarchy-android/blob/main/README.zh-CN.md">
-        <img src="assets/gallery/02_omarchy.webp" alt="Omarchy Android 手机实跑 Wayland Linux 桌面" width="100%" />
-      </a><br />
-      <strong><a href="https://github.com/Audrey-cn/omarchy-android/blob/main/README.zh-CN.md">📱 Omarchy Android</a></strong><br />
-      <sub>免 Root Ubuntu · Sway Wayland · <a href="https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh">实测记录</a></sub>
+      <strong><a href="https://github.com/Audrey-cn/agent-dispatch">🌌 Dispatch</a></strong><br />
+      <sub>本地模型网关</sub>
     </td>
   </tr>
+</table>
+
+**第 11 次都挂了，第 3 次怎么还在报喜？**
+
+Oria 的离线演示里，第 3 次重试的成功消息迟到了。旧代码只认最后收到的消息，硬是给失败的构建亮了绿灯。
+
+```text
+Before  attempt 3  passed
+After  attempt 11  failed
+```
+
+[**用 Python 3 离线重放 →**](https://github.com/Audrey-cn/Oria/blob/master/docs/demo/ci-retries/README.zh-CN.md#build-0069)　同一批模拟事件，改成按重试编号判断。红得很诚实。免装 Oria，也不用 API 密钥。
+
+**CSV 去个重，顺手把我的工号改了？**
+
+`007` 和 `7`，算术上没毛病，人事部可能有意见。保留前导零只是 [RPE v2.3.2 评测](https://github.com/Audrey-cn/rpe-harness/blob/main/reports/v2.3.2/long-horizon-benchmark/README.md)里的一项。按各自验收规则，RPE 通过 **35/35** 项，模型直接输出通过 **24/35** 项。
+
+<div align="center">
+<a href="assets/live/rpe.gif">
+<img src="assets/live/rpe.gif" width="480" alt="RPE v2.4.2 本地审批台实录 · CSV 去重，保留 007 和 7" title="RPE v2.4.2 本地审批台实录 · CSV 去重，保留 007 和 7" />
+</a>
+</div>
+
+## ⚡ 旧手机没退休，M1 也没闲着
+
+**[Omarchy Android](https://github.com/Audrey-cn/omarchy-android)** · 白天是 Linux 桌面，晚上是约 3 W 的口袋服务器。包充电，不包双休。
+
+<div align="center">
+<a href="https://github.com/Audrey-cn/omarchy-android/blob/main/README.zh-CN.md">
+<img src="assets/live/omarchy.gif" alt="Omarchy Android 手机实跑 Wayland Linux 桌面" width="480" />
+</a>
+</div>
+
+**手机都睡了，还能 SSH 进去吗？**
+
+能。[这台安卓机](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh)插着电，熄屏 **623 秒**后，我通过 USB 新开了一条 SSH 连接。手边也有台准备退休的？[免 Root，给它安排个 Linux 桌面。](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/initial-install.md)
+
+**[Splash M1 Turbo](https://github.com/Audrey-cn/splash-m1-turbo/blob/m1-turbo/M1_MAX_TURBO_GUIDE.md)** · 旧手机忙着值夜班，我让 M1 Max 在本地跑 Qwen4-35B-A3B。生成结构化 JSON 时，峰值到了 **97.2 tok/s**。
+
+## 🎮 手机跑 PS4，手柄呢？
+
+有人在手机上玩手游，我把 PS4 的《机战 OG》搬了过来。
+
+点一下格子，光标自己过去按 ○。两根大拇指终于不用在玻璃上摸十字键了。
+
+<table>
   <tr>
     <td align="center" width="33.3%">
       <a href="https://github.com/Audrey-cn/srwog-md-android">
         <img src="assets/gallery/03_srwog.webp" alt="机战 OG 月之民 PS4 静态重编译安卓真机画面" width="100%" />
       </a><br />
-      <strong><a href="https://github.com/Audrey-cn/srwog-md-android">🚀 机战 OG：月之民</a></strong><br />
-      <sub>PS4 → ARM64 AOT · Turnip Vulkan · 14 MB APK</sub>
+      <strong><a href="https://github.com/Audrey-cn/srwog-md-android">🚀 机战 OG</a></strong><br />
+      <sub>ARM64 AOT · Vulkan</sub>
     </td>
     <td align="center" width="33.3%">
       <a href="https://github.com/Audrey-cn/odin-sphere-port">
         <img src="assets/gallery/04_odin.webp" alt="奥丁领域 WebGL 高清移植" width="100%" />
       </a><br />
-      <strong><a href="https://github.com/Audrey-cn/odin-sphere-port">🎨 奥丁领域 WebGL 版</a></strong><br />
-      <sub>Three.js 60–120Hz · 原生香草社界面 · CAS</sub>
+      <strong><a href="https://github.com/Audrey-cn/odin-sphere-port">🎨 奥丁领域</a></strong><br />
+      <sub>WebGL · CAS</sub>
     </td>
     <td align="center" width="33.3%">
       <a href="https://github.com/Audrey-cn/dqb-port">
         <img src="assets/gallery/05_dqb.webp" alt="创世小玩家 WebGL 60 帧体素移植" width="100%" />
       </a><br />
-      <strong><a href="https://github.com/Audrey-cn/dqb-port">🧱 创世小玩家 WebGL 版</a></strong><br />
-      <sub>Three.js 60 帧体素光影 · 经典 DQ 命令窗</sub>
+      <strong><a href="https://github.com/Audrey-cn/dqb-port">🧱 创世小玩家</a></strong><br />
+      <sub>WebGL · 体素光影</sub>
     </td>
   </tr>
 </table>
 
----
+**[拆开看看《机战 OG》怎么跑的 →](https://github.com/Audrey-cn/srwog-md-android/blob/main/docs/engineering/porting-retrospective.md)**　PS4 x86-64 静态重编译到 ARM64，画面交给 Vulkan。**14 MB** 是 APK 的大小，游戏数据请自备。
 
-## 🧪 正在折腾的实验台
+**给手机降降温。** XCOM 跑到 60 帧，功耗从 9.53 W 降到 2.11 W。
+
+| 推理与系统 | 移植与功耗 |
+| :--- | :--- |
+| ⚡ [**97.2 tok/s**](https://github.com/Audrey-cn/splash-m1-turbo/blob/m1-turbo/M1_MAX_TURBO_GUIDE.md)<br />M1 Max · JSON 峰值 | 🚀 [**14 MB**](https://github.com/Audrey-cn/srwog-md-android)<br />机战 OG · APK |
+| 📱 [**623 秒**](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh)<br />熄屏后新建 SSH | 🕹️ [**2.11 W**](https://github.com/Audrey-cn/retro-android-revival)<br />XCOM · 60 帧 |
+
+## 🧰 正在折腾的实验台
+
+我给旧设备找新工作，也给 AI 的“完成了”写测试。
+
+```yaml
+# $ cat ~/.audrey/config.yml
+name: Audrey
+occupation: 全栈折腾工程师
+alignment: Chaotic Good
+
+hardware:
+  retired_devices: 不存在的
+  unsupported_platforms: 待适配
+  minimum_requirements: 仅供参考
+
+ai:
+  trust_model: 先跑测试
+  favorite_phrase: "你确定？"
+
+status: It works on my phone.
+```
+
+> 算力和数据，掌握在自己手里。把本不该跑起来的东西，做到像原生一样。
 
 ### 🤖 实验台 01 · AI Agent 基础设施与本地推理
 
@@ -112,8 +150,8 @@ rules:
 | :--- | :--- | :--- |
 | [**`Oria`**](https://github.com/Audrey-cn/Oria/blob/master/README.zh-CN.md) | 🪐 **Oria · 光屿** —— 本地优先 AI 智能体桌面与**自有算力（BYOC）工作台**：并行 Git Worktree、Diff 审查、3D WebGL 桌面伴侣与三层自有运行环境（本机 / Docker / 口袋服务器）。附 Python 离线可复现 [CI 状态乱序案例](https://github.com/Audrey-cn/Oria/blob/master/docs/demo/ci-retries/README.zh-CN.md#build-0069)。 | `Electron` `TypeScript` `Python` `WebGL` |
 | [**`splash-m1-turbo`**](https://github.com/Audrey-cn/splash-m1-turbo) | ⚡ **Apple M1 全系 Metal 4 + ANE + 本地 MLX DFlash2 加速引擎**（`v1.8.0-m1-turbo`）：24 核 M1 Max 跑 **Qwen4-35B-A3B**，结构化 JSON 实测峰值 **97.2 tok/s**，64K Hermes 会话在 99.9% 提示缓存命中下稳定 **65.7–72.0 tok/s**（[实测与调优记录](https://github.com/Audrey-cn/splash-m1-turbo/blob/m1-turbo/M1_MAX_TURBO_GUIDE.md)）。 | `Metal 4` `C++20` `ANE` `MLX` |
-| [**`agent-dispatch`**](https://github.com/Audrey-cn/agent-dispatch) | 🌌 **Mirage 桌面端 &amp; Agent Dispatch** —— 本地多协议大模型网关（OpenAI / Anthropic / Gemini）与分岗派工编排中心：支持交付结果核验、断线续跑与高命中提示缓存保护。最新版本：[**Mirage v0.6.4**](https://github.com/Audrey-cn/agent-dispatch/releases/tag/v0.6.4) · Agent Dispatch `0.10.0rc10`（[工程试点数据](https://github.com/Audrey-cn/agent-dispatch/blob/main/docs/52-engineering-pilot.md#实际结果)）。 | `Electron` `TypeScript` `React` `MCP` |
-| [**`rpe-harness`**](https://github.com/Audrey-cn/rpe-harness/blob/main/README.zh-CN.md) | ⚙️ **零常驻守护进程的可验证执行内核**（`v2.4.1`）：stdio MCP + 本地审批台，把文件操作变成可核对的确定性步骤；五轮共享步骤实测 **35/35 vs 原生 24/35**（[评测记录](https://github.com/Audrey-cn/rpe-harness/blob/main/reports/v2.3.2/long-horizon-benchmark/README.md) · [SQLite 锁冲突修复](https://github.com/Audrey-cn/rpe-harness/pull/4)）。自 [v2.4.1](https://github.com/Audrey-cn/rpe-harness/releases/tag/v2.4.1) 起：由宿主选定文件，生成 CSV 去重 / JSON 格式化提案，审批与执行分离。`35/35` 为 v2.3.2 的实测。 | `Python` `MCP` `Node.js` `SQLite` |
+| [**`agent-dispatch`**](https://github.com/Audrey-cn/agent-dispatch) | 🌌 [**Dispatch**](https://github.com/Audrey-cn/agent-dispatch/releases/latest) 通过一个本地入口连接多个模型供应商，修复不兼容的请求参数，查看调用与用量。 | `Electron` `TypeScript` |
+| [**`rpe-harness`**](https://github.com/Audrey-cn/rpe-harness/blob/main/README.zh-CN.md) | ⚙️ **零常驻守护进程的可验证执行内核**（[v2.4.2](https://github.com/Audrey-cn/rpe-harness/releases/tag/v2.4.2)）：stdio MCP + 本地审批台，把文件操作变成可核对的确定性步骤；五轮共享步骤实测 **35/35 vs 原生 24/35**（[评测记录](https://github.com/Audrey-cn/rpe-harness/blob/main/reports/v2.3.2/long-horizon-benchmark/README.md) · [SQLite 锁冲突修复](https://github.com/Audrey-cn/rpe-harness/pull/4)）。自 [v2.4.1](https://github.com/Audrey-cn/rpe-harness/releases/tag/v2.4.1) 起：由宿主选定文件，生成 CSV 去重 / JSON 格式化提案，审批与执行分离。`35/35` 为 v2.3.2 的实测。 | `Python` `MCP` `Node.js` `SQLite` |
 | [**`universal-agent-embedding-kit`**](https://github.com/Audrey-cn/universal-agent-embedding-kit/blob/main/README.zh.md) | 🧬 模型无关、证据优先的嵌入式 Agent 工具箱：严格结果验真、自适应上下文、推理深度路由、缓存成本模型与完整[评测日志](https://github.com/Audrey-cn/universal-agent-embedding-kit/blob/main/benchmarks/results/capability-runs/mimo_code-capability-run.json)。 | `Python` `LLM` `MCP` `Benchmarks` |
 
 ### 📱 实验台 02 · 跨界系统与硬件整活
@@ -121,7 +159,7 @@ rules:
 | 仓库 | 核心亮点 | 技术栈 |
 | :--- | :--- | :--- |
 | [**`omarchy-android`**](https://github.com/Audrey-cn/omarchy-android/blob/main/README.zh-CN.md) | 📱 **免 Root Ubuntu 24.04 ARM64 + Sway Wayland**：白天是随身 AI 工作站，夜间化身 **~3 W 静音、自带电池 UPS 的口袋 Linux 服务器**（SSH / WayVNC / Tailscale），实测锁屏熄屏 **623 秒**后仍可秒连 USB SSH（[实测报告](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh) · [首次安装](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/initial-install.md#新用户首次安装)）。 | `Kotlin` `Ubuntu` `Wayland` `Tailscale` |
-| [**`cf-sv9-hackintosh`**](https://github.com/Audrey-cn/cf-sv9-hackintosh) | 🍎 **松下 CF-SV9 准白苹果日用完全体**（`macOS 14.7.7 &amp; 15.6` 双版全通 · OpenCore 1.0.8 · **全程开启 SIP**）：解锁**真·硬件 S3 深度睡眠**（合盖呼吸灯 + 风扇停转，**14 小时纯电池合盖仅掉电 4.1% / `~0.29%/h`**，开盖 **2.47s 秒醒**，25 次睡醒 0 崩溃），全接口满血（**Type-C 一线通视频/PD、HDMI、千兆网口、USB-A、原生系统 Wi-Fi/蓝牙、圆盘触控防误触与自编译 Intel SST DMIC 阵列麦**）。 | `OpenCore` `真 S3 睡眠` `IntelSSTDMIC` `macOS` |
+| [**`cf-sv9-hackintosh`**](https://github.com/Audrey-cn/cf-sv9-hackintosh) | 🍎 **松下 CF-SV9 准白苹果日用完全体**（`macOS 14.7.7 & 15.6` 双版全通 · OpenCore 1.0.8 · **全程开启 SIP**）：解锁**真·硬件 S3 深度睡眠**（合盖呼吸灯 + 风扇停转，**14 小时纯电池合盖仅掉电 4.1% / `~0.29%/h`**，开盖 **2.47s 秒醒**，25 次睡醒 0 崩溃），全接口满血（**Type-C 一线通视频/PD、HDMI、千兆网口、USB-A、原生系统 Wi-Fi/蓝牙、圆盘触控防误触与自编译 Intel SST DMIC 阵列麦**）。 | `OpenCore` `真 S3 睡眠` `Intel SST DMIC` `macOS` |
 | [**`sv1-hackintosh`**](https://github.com/Audrey-cn/sv1-hackintosh) | 🍎 松下 **CF-SV1**（i5-1135G7 / Iris Xe 80EU）macOS 26 Tahoe + WhateverXe 工程库、AMI BIOS IFR 提取器与底层显核适配。 | `Python` `OpenCore` `BIOS/IFR` `macOS` |
 
 ### 🎮 实验台 03 · 主机移植、静态重编译与浏览器游戏实验室
@@ -134,19 +172,19 @@ rules:
 | [**`retro-android-revival`**](https://github.com/Audrey-cn/retro-android-revival) | 🕹️ **Android 17 / Adreno 840 老手游复活与超低功耗工具箱**：**XCOM 1.7.0**（UE3 60/90 帧 **`9.53 W → 2.11 W`**、GLES2 CAS+ACES）与 **Beat Da Beat 1.0.0**（零改库 IL2CPP 反射面板 **`2.29 W`**）—— 纯源码补丁，并提供社区共用的离线签名密钥，支持保留存档的覆盖升级。 | `Android 17` `UE3 / IL2CPP` `GLES2` `Perfetto` |
 | [**`indie-game-lab`**](https://github.com/Audrey-cn/indie-game-lab) · [▶ **在线试玩**](https://audrey-cn.github.io/indie-game-lab/) | 🎲 零依赖、单 HTML 文件、100% 离线原创游戏实验室：[**月面采集站**](https://audrey-cn.github.io/indie-game-lab/projects/lunar-field-station/)（WebGL2 勘探采矿与电影感赛车 · [渲染拆解](https://github.com/Audrey-cn/indie-game-lab/blob/main/projects/lunar-field-station/docs/RENDERING_BREAKDOWN.md)）、**扫地机大冒险**（2D 客厅手绘肉鸽）与 **魔女猫球**（吉卜力赛璐璐 3D 滚球竞速）。 | `HTML5` `WebGL2` `Three.js` `Single-File` |
 
-> 🔗 **跨实验台联动：** [`Oria`](https://github.com/Audrey-cn/Oria/blob/master/README.zh-CN.md)（桌面端与多智能体编排） ↔ [`omarchy-android`](https://github.com/Audrey-cn/omarchy-android/blob/main/README.zh-CN.md)（~3 W 静音口袋服务器） + [`rpe-harness`](https://github.com/Audrey-cn/rpe-harness/blob/main/README.zh-CN.md)（确定性独立验真内核） + **5 套开源主机移植 Skills**（[`srwog-md-android/skills`](https://github.com/Audrey-cn/srwog-md-android/tree/main/skills)）。
+> 🔗 **这些玩意儿居然能一起用。** [`Oria`](https://github.com/Audrey-cn/Oria/blob/master/README.zh-CN.md)（桌面端与多智能体编排） ↔ [`omarchy-android`](https://github.com/Audrey-cn/omarchy-android/blob/main/README.zh-CN.md)（~3 W 静音口袋服务器） + [`rpe-harness`](https://github.com/Audrey-cn/rpe-harness/blob/main/README.zh-CN.md)（确定性独立验真内核） + **5 套开源主机移植 Skills**（[`srwog-md-android/skills`](https://github.com/Audrey-cn/srwog-md-android/tree/main/skills)）。
 
 ---
 
-## 🧭 演进脉络
+## 🧭 事情是怎么逐渐失控的
 
-- **`2023 – 2024` · 提示词工程研究** — 深入探索结构化推理、提示词架构与纯大模型工作流的边界。
-- **`2025` · 团队私仓工程化研发** — 转向真实系统落地：内部 AI Agent 底座、自动化评测管线与跨端原型。
-- **`2026 – 至今` · 全面开源、自有算力栈与主机 AOT 移植** — 提炼并开源可验证执行内核、本地优先 AI 桌面、M1 Metal 4 推理加速、掌上 Linux 服务器、PS4/WebGL 主机移植与单文件 WebGL2 独立游戏。
+- **`2023 – 2024`**　研究怎么让 AI 听话。
+- **`2025`**　它说「好的，已完成」。我开始写自动化验收。
+- **`2026 – 至今`**　给旧手机装了 Ubuntu，把 PS4 游戏搬上 Android，顺便给 AI 做了个桌面。现在它说「已完成」，我有地方看 Diff 了。
 
 ---
 
-## 🛠️ 常用装备
+## 🛠️ 作案工具
 
 - **系统与图形：** `C / C++20` · `ARM64 AOT` · `Vulkan / Turnip` · `Metal 4 / ANE` · `WebGL2 / Three.js` · `GLES2 / CAS`
 - **应用与工程：** `TypeScript` · `Python` · `Kotlin` · `Electron` · `React` · `Shell / Zsh`
@@ -156,5 +194,13 @@ rules:
 ---
 
 <div align="center">
-  <sub>🤝 <strong>开放协作：</strong> 所有公开仓库均欢迎 <strong>Fork 二次开发、提 Issue / PR</strong>，也欢迎提交 <a href="https://github.com/Audrey-cn/omarchy-android/issues/new?template=device_report.yml">Omarchy 真机复测报告</a>，一起折腾 ✨</sub>
+
+**「我这台手机跑不了 Omarchy。」**<br />
+[带上机型、系统和复现步骤来找我。](https://github.com/Audrey-cn/omarchy-android/issues/new?template=device_report.yml) 又有得折腾了。
+
 </div>
+
+```console
+audrey@lab:~$ shutdown now
+Permission denied: 还有一个想法没试。
+```
