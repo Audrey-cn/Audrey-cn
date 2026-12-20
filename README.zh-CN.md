@@ -164,6 +164,12 @@ motto: "硬件规格是建议，不是限制。"
   <sub>🤝 <strong>开放协作：</strong> 所有公开仓库均欢迎 <strong>Fork 二次开发、提 Issue / PR</strong>，也欢迎提交 <a href="https://github.com/Audrey-cn/omarchy-android/issues/new?template=device_report.yml">Omarchy 真机复测报告</a>，一起折腾 ✨</sub>
 </div>
 
+### 我支持开放研究
+
+我反对 [Anthropic 于 2026 年 12 月 18 日宣布的政策](https://www.anthropic.com/news/expanding-safeguards-ai-research)。按这项政策，外部研究者使用下一版 Opus 研究语言模型预训练会受到限制，Anthropic 的内部研究模型却不受同样限制。即使只拿小模型验证一个想法，这个差别也存在。
+
+我支持 [MIT + NO CLAUDE](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE) 倡议。每个项目的授权范围以对应版本和文件为准。我尊重开发者自行选择工具的权利。
+
 ```console
 audrey@lab:~$ shutdown now
 Permission denied: 还有一个想法没试。

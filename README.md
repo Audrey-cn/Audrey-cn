@@ -164,6 +164,12 @@ motto: "Hardware is a suggestion, not a limitation."
   <sub>🤝 <strong>Open Collaboration:</strong> Forks, Issues, PRs, and <a href="https://github.com/Audrey-cn/omarchy-android/issues/new?template=device_report.yml">real-device test reports</a> are warmly welcomed across all public repositories.</sub>
 </div>
 
+### Open research
+
+I oppose [Anthropic’s December 18, 2026 policy](https://www.anthropic.com/news/expanding-safeguards-ai-research). It restricts external researchers using the next Opus for language model pretraining research while exempting Anthropic’s internal research models. That distinction applies even to small experiments.
+
+I support the [MIT + NO CLAUDE initiative](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE). Check the terms for the specific project, version, and files you use. I respect independent developers’ choice of tools.
+
 ```console
 audrey@lab:~$ shutdown now
 Permission denied: One more idea.
