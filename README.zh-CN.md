@@ -12,6 +12,8 @@
 
 [![Lab Status](https://img.shields.io/badge/实验室状态-持续出货中-10B981?style=for-the-badge)](#-正在折腾的实验台)
 [![X @Aubuildsag](https://img.shields.io/badge/X-@Aubuildsag-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Aubuildsag)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-auderoy-FFD21E?style=for-the-badge&logo=huggingface&logoColor=000)](https://huggingface.co/auderoy)
+[![ModelScope](https://img.shields.io/badge/ModelScope-Audrey__cn-624AFF?style=for-the-badge)](https://www.modelscope.cn/profile/audreylee)
 [![BYOC Agents](https://img.shields.io/badge/BYOC-自有算力_AI_栈-6366F1?style=for-the-badge)](https://github.com/Audrey-cn/Oria)
 [![Pocket Linux](https://img.shields.io/badge/ARM64-掌上_Linux_服务器-0EA5E9?style=for-the-badge&logo=ubuntu&logoColor=white)](https://github.com/Audrey-cn/omarchy-android)
 [![PS4 AOT](https://img.shields.io/badge/PS4_→_ARM64-AOT_%2B_Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white)](https://github.com/Audrey-cn/srwog-md-android)
