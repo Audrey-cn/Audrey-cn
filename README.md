@@ -4,7 +4,7 @@
 
 # ⚡ Audrey's Cyber Lab
 
-**Building local-first BYOC AI agent desktops, turning idle phones into ~3 W pocket Linux servers,<br />pushing M1 Max local inference to 97.2 tok/s, and recompiling PS4 classics to Android ARM64.**
+**Building local-first BYOC AI agent desktops, turning idle phones into ~3 W pocket Linux servers,<br />helping local agents reuse long code contexts on M1 Max, and recompiling PS4 classics to Android ARM64.**
 
 **English** · [**简体中文**](README.zh-CN.md)
 
@@ -42,9 +42,9 @@ motto: "Hardware is a suggestion, not a limitation."
 
 <div align="center">
 
-| ⚡ [`97.2 tok/s`](https://github.com/Audrey-cn/splash-m1-turbo/blob/m1-turbo/M1_MAX_TURBO_GUIDE.md) | 📱 [`623s Sleep SSH`](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh) | 🚀 [`14 MB APK`](https://github.com/Audrey-cn/srwog-md-android) | 🕹️ [`2.11 W`](https://github.com/Audrey-cn/retro-android-revival) |
+| ⚡ [`408.1 s → 2.0 s`](https://huggingface.co/spaces/auderoy/splash-m1-turbo) | 📱 [`623s Sleep SSH`](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh) | 🚀 [`14 MB APK`](https://github.com/Audrey-cn/srwog-md-android) | 🕹️ [`2.11 W`](https://github.com/Audrey-cn/retro-android-revival) |
 | :---: | :---: | :---: | :---: |
-| **M1 Max · Qwen4-35B**<br /><sub>Metal 4 + ANE · `65–72 tok/s` @ 64K</sub> | **Pocket Linux Server**<br /><sub>Rootless Android · Measured Wake SSH</sub> | **PS4 → ARM64 AOT**<br /><sub>Turnip Vulkan · `<0.1 ms` Direct Touch</sub> | **XCOM 60 FPS Revival**<br /><sub>Android 17 · `−78%` Power vs Stock</sub> |
+| **M1 Max · Near 128K**<br /><sub>Median wait for both answers after tools</sub> | **Pocket Linux Server**<br /><sub>Rootless Android · Measured Wake SSH</sub> | **PS4 → ARM64 AOT**<br /><sub>Turnip Vulkan · `<0.1 ms` Direct Touch</sub> | **XCOM 60 FPS Revival**<br /><sub>Android 17 · `−78%` Power vs Stock</sub> |
 
 </div>
 
@@ -110,7 +110,7 @@ motto: "Hardware is a suggestion, not a limitation."
 | Experiment | What's cooking | Tech |
 | :--- | :--- | :--- |
 | [**`Oria`**](https://github.com/Audrey-cn/Oria) | 🪐 **Oria · 光屿** — Local-first AI Agent Desktop &amp; **BYOC Bot-Computer Workbench**: parallel Git worktrees, diff review, 3D WebGL Living Bots &amp; 3-tier self-owned runtimes (Local / Docker / Pocket Server). Includes an offline Python [CI retry replay](https://github.com/Audrey-cn/Oria/blob/master/docs/demo/ci-retries/README.md#build-0069). | `Electron` `TypeScript` `Python` `WebGL` |
-| [**`splash-m1-turbo`**](https://github.com/Audrey-cn/splash-m1-turbo) | ⚡ **Apple M1 Metal 4 + ANE + MLX DFlash2** inference fork ([`v1.9.0-m1-turbo`](https://github.com/Audrey-cn/splash-m1-turbo/releases/tag/v1.9.0-m1-turbo)): **45.5% median elapsed-time reduction** across ten local agent tasks on one 64 GB M1 Max (opt-in). Prior v1.8.0 measurements: **Qwen4-35B-A3B** on a 24-core M1 Max reached up to **97.2 tok/s** JSON and **65.7–72.0 tok/s** in 64K Hermes sessions at 99.9% prompt cache hits ([Benchmarks &amp; caveats](https://github.com/Audrey-cn/splash-m1-turbo/blob/m1-turbo/M1_MAX_TURBO_GUIDE.md)). | `Metal 4` `C++20` `ANE` `MLX` |
+| [**`splash-m1-turbo`**](https://github.com/Audrey-cn/splash-m1-turbo) | ⚡ **Qwen4-35B-A3B · 64 GB M1 Max** · [`v1.9.0-m1-turbo`](https://github.com/Audrey-cn/splash-m1-turbo/releases/tag/v1.9.0-m1-turbo). Across [12 paired runs](https://github.com/Audrey-cn/splash-m1-turbo/blob/m1-turbo/docs/agent-performance.md) on three projects at 64K and near 128K, opt-in changes cut ten-task time by **45.5%** at the median, including startup and the first read. Strict completions rose from **73/120 to 109/120**. The [2.0 s follow-up](https://huggingface.co/spaces/auderoy/splash-m1-turbo) starts after tool results. Earlier JSON peak [97.2 tok/s](https://github.com/Audrey-cn/splash-m1-turbo/blob/m1-turbo/M1_MAX_TURBO_GUIDE.md). | `Metal 4` `C++20` `ANE` `MLX` |
 | [**`agent-dispatch`**](https://github.com/Audrey-cn/agent-dispatch) | 🌌 **Mirage Desktop &amp; Agent Dispatch** — Local multi-protocol LLM gateway (OpenAI / Anthropic / Gemini) &amp; role-routed Agent orchestrator with resumable delivery checks &amp; prompt-cache protection ([Pilot data](https://github.com/Audrey-cn/agent-dispatch/blob/main/docs/52-engineering-pilot.md#实际结果)). | `Electron` `TypeScript` `React` `MCP` |
 | [**`rpe-harness`**](https://github.com/Audrey-cn/rpe-harness) | ⚙️ **Zero-Daemon Verifiable Execution Kernel** (`v2.3.2`): stdio MCP + local Approval Inbox for deterministic file operations — **35/35 vs 24/35** direct output on shared long-horizon steps ([Benchmark](https://github.com/Audrey-cn/rpe-harness/blob/main/reports/v2.3.2/long-horizon-benchmark/README.md) · [SQLite lock fix](https://github.com/Audrey-cn/rpe-harness/pull/4)). | `Python` `MCP` `Node.js` `SQLite` |
 | [**`universal-agent-embedding-kit`**](https://github.com/Audrey-cn/universal-agent-embedding-kit) | 🧬 Model-agnostic, embeddable agent kit: strict output verification, adaptive context, effort routing, cache-aware cost model &amp; recorded [capability runs](https://github.com/Audrey-cn/universal-agent-embedding-kit/blob/main/benchmarks/results/capability-runs/mimo_code-capability-run.json). | `Python` `LLM` `MCP` `Benchmarks` |

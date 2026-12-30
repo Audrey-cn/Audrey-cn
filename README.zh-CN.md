@@ -4,7 +4,7 @@
 
 # ⚡ Audrey 的赛博折腾实验室
 
-**打造本地优先自有算力 AI 桌面 · 用旧手机搭 ~3 W 静音口袋服务器<br />把 M1 Max 本地推理压榨到 97.2 tok/s · 把 PS4 经典大作静态重编译进安卓手机**
+**打造本地优先自有算力 AI 桌面 · 用旧手机搭 ~3 W 静音口袋服务器<br />让 M1 Max 上的本地 Agent 复用已读的项目代码 · 把 PS4 经典大作静态重编译进安卓手机**
 
 [**English**](README.md) · **简体中文**
 
@@ -42,9 +42,9 @@ motto: "硬件规格是建议，不是限制。"
 
 <div align="center">
 
-| ⚡ [`97.2 tok/s`](https://github.com/Audrey-cn/splash-m1-turbo/blob/m1-turbo/M1_MAX_TURBO_GUIDE.md) | 📱 [`623s 熄屏 SSH`](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh) | 🚀 [`14 MB APK`](https://github.com/Audrey-cn/srwog-md-android) | 🕹️ [`2.11 W`](https://github.com/Audrey-cn/retro-android-revival) |
+| ⚡ [`408.1 s → 2.0 s`](https://huggingface.co/spaces/auderoy/splash-m1-turbo) | 📱 [`623s 熄屏 SSH`](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh) | 🚀 [`14 MB APK`](https://github.com/Audrey-cn/srwog-md-android) | 🕹️ [`2.11 W`](https://github.com/Audrey-cn/retro-android-revival) |
 | :---: | :---: | :---: | :---: |
-| **M1 Max · Qwen4-35B**<br /><sub>Metal 4 + ANE · 64K `65–72 tok/s`</sub> | **掌上 Linux 服务器**<br /><sub>免 Root 安卓 · 锁屏实测重连</sub> | **PS4 → ARM64 AOT**<br /><sub>Turnip Vulkan · `<0.1 ms` 直触</sub> | **XCOM 60 帧复活**<br /><sub>Android 17 · 较原版降功耗 `78%`</sub> |
+| **M1 Max · 近 128K**<br /><sub>工具回传后两路答完的等待中位数</sub> | **掌上 Linux 服务器**<br /><sub>免 Root 安卓 · 锁屏实测重连</sub> | **PS4 → ARM64 AOT**<br /><sub>Turnip Vulkan · `<0.1 ms` 直触</sub> | **XCOM 60 帧复活**<br /><sub>Android 17 · 较原版降功耗 `78%`</sub> |
 
 </div>
 
@@ -110,7 +110,7 @@ motto: "硬件规格是建议，不是限制。"
 | 仓库 | 核心亮点 | 技术栈 |
 | :--- | :--- | :--- |
 | [**`Oria`**](https://github.com/Audrey-cn/Oria/blob/master/README.zh-CN.md) | 🪐 **Oria · 光屿** —— 本地优先 AI 智能体桌面与**自有算力（BYOC）工作台**：并行 Git Worktree、Diff 审查、3D WebGL 桌面伴侣与三层自有运行环境（本机 / Docker / 口袋服务器）。附 Python 离线可复现 [CI 状态乱序案例](https://github.com/Audrey-cn/Oria/blob/master/docs/demo/ci-retries/README.zh-CN.md#build-0069)。 | `Electron` `TypeScript` `Python` `WebGL` |
-| [**`splash-m1-turbo`**](https://github.com/Audrey-cn/splash-m1-turbo) | ⚡ **Apple M1 全系 Metal 4 + ANE + 本地 MLX DFlash2 加速引擎**（[`v1.9.0-m1-turbo`](https://github.com/Audrey-cn/splash-m1-turbo/releases/tag/v1.9.0-m1-turbo)）：单台 64 GB M1 Max 十项本地 Agent 任务**耗时降幅中位数 45.5%**（按需启用）。此前 v1.8.0 实测：24 核 M1 Max 跑 **Qwen4-35B-A3B**，结构化 JSON 实测峰值 **97.2 tok/s**，64K Hermes 会话在 99.9% 提示缓存命中下稳定 **65.7–72.0 tok/s**（[实测与调优记录](https://github.com/Audrey-cn/splash-m1-turbo/blob/m1-turbo/M1_MAX_TURBO_GUIDE.md)）。 | `Metal 4` `C++20` `ANE` `MLX` |
+| [**`splash-m1-turbo`**](https://github.com/Audrey-cn/splash-m1-turbo) | ⚡ **Qwen4-35B-A3B · 64 GB M1 Max** · [`v1.9.0-m1-turbo`](https://github.com/Audrey-cn/splash-m1-turbo/releases/tag/v1.9.0-m1-turbo)。在三个项目上完成 64K 与近 128K [十二对实测](https://github.com/Audrey-cn/splash-m1-turbo/blob/m1-turbo/docs/agent-performance.md)，启用可选优化后，含启动和首次读入的十题耗时中位降幅 **45.5%**，严格通过 **73/120 → 109/120**。[交互对比](https://huggingface.co/spaces/auderoy/splash-m1-turbo)中的 2.0 秒只计工具回传后的等待。历史 JSON 峰值 [97.2 tok/s](https://github.com/Audrey-cn/splash-m1-turbo/blob/m1-turbo/M1_MAX_TURBO_GUIDE.md)。 | `Metal 4` `C++20` `ANE` `MLX` |
 | [**`agent-dispatch`**](https://github.com/Audrey-cn/agent-dispatch) | 🌌 **Mirage 桌面端 &amp; Agent Dispatch** —— 本地多协议大模型网关（OpenAI / Anthropic / Gemini）与分岗派工编排中心：支持交付结果核验、断线续跑与高命中提示缓存保护（[工程试点数据](https://github.com/Audrey-cn/agent-dispatch/blob/main/docs/52-engineering-pilot.md#实际结果)）。 | `Electron` `TypeScript` `React` `MCP` |
 | [**`rpe-harness`**](https://github.com/Audrey-cn/rpe-harness/blob/main/README.zh-CN.md) | ⚙️ **零常驻守护进程的可验证执行内核**（`v2.3.2`）：stdio MCP + 本地审批台，把文件操作变成可核对的确定性步骤；五轮共享步骤实测 **35/35 vs 原生 24/35**（[评测记录](https://github.com/Audrey-cn/rpe-harness/blob/main/reports/v2.3.2/long-horizon-benchmark/README.md) · [SQLite 锁冲突修复](https://github.com/Audrey-cn/rpe-harness/pull/4)）。 | `Python` `MCP` `Node.js` `SQLite` |
 | [**`universal-agent-embedding-kit`**](https://github.com/Audrey-cn/universal-agent-embedding-kit/blob/main/README.zh.md) | 🧬 模型无关、证据优先的嵌入式 Agent 工具箱：严格结果验真、自适应上下文、推理深度路由、缓存成本模型与完整[评测日志](https://github.com/Audrey-cn/universal-agent-embedding-kit/blob/main/benchmarks/results/capability-runs/mimo_code-capability-run.json)。 | `Python` `LLM` `MCP` `Benchmarks` |
