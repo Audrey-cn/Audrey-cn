@@ -129,8 +129,7 @@ motto: "硬件规格是建议，不是限制。"
 | 仓库 | 核心亮点 | 技术栈 |
 | :--- | :--- | :--- |
 | [**`omarchy-android`**](https://github.com/Audrey-cn/omarchy-android/blob/main/README.zh-CN.md) | 📱 **免 Root Ubuntu 24.04 ARM64 + Sway Wayland**：白天是随身 AI 工作站，夜间化身 **~3 W 静音、自带电池 UPS 的口袋 Linux 服务器**（SSH / WayVNC / Tailscale），实测锁屏熄屏 **623 秒**后仍可秒连 USB SSH（[实测报告](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh) · [首次安装](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/initial-install.md#新用户首次安装)）。 | `Kotlin` `Ubuntu` `Wayland` `Tailscale` |
-| [**`cf-sv9-hackintosh`**](https://github.com/Audrey-cn/cf-sv9-hackintosh) | 🍎 **松下 CF-SV9 准白苹果日用完全体**（`macOS 14.7.7 &amp; 15.6` 双版全通 · OpenCore 1.0.8 · **全程开启 SIP**）：解锁**真·硬件 S3 深度睡眠**（合盖呼吸灯 + 风扇停转，**14 小时纯电池合盖仅掉电 4.1% / `~0.29%/h`**，开盖 **2.47s 秒醒**，25 次睡醒 0 崩溃），全接口满血（**Type-C 一线通视频/PD、HDMI、千兆网口、USB-A、原生系统 Wi-Fi/蓝牙、圆盘触控防误触与自编译 Intel SST DMIC 阵列麦**）。 | `OpenCore` `真 S3 睡眠` `IntelSSTDMIC` `macOS` |
-| [**`sv1-hackintosh`**](https://github.com/Audrey-cn/sv1-hackintosh) | 🍎 松下 **CF-SV1**（i5-1135G7 / Iris Xe 80EU）macOS 26 Tahoe + WhateverXe 工程库、AMI BIOS IFR 提取器与底层显核适配。 | `Python` `OpenCore` `BIOS/IFR` `macOS` |
+| [**`MacField`**](https://github.com/Audrey-cn/MacField) | 🍎 **Intel 机型上的 macOS 26** · 用 XeControl 体检，结合松下 CF-SV1、CF-SV9 和 Z690 实测记录排查启动、显示与睡醒问题。[EFI 参考包](https://github.com/Audrey-cn/MacField/releases/tag/efi-20261231) · 下一步研究在 Intel 宿主运行 ARM 版 macOS 27。 | `Swift` `Python` `OpenCore` |
 
 ### 🎮 实验台 03 · 主机移植、静态重编译与浏览器游戏实验室
 

@@ -129,8 +129,7 @@ motto: "Hardware is a suggestion, not a limitation."
 | Experiment | What's cooking | Tech |
 | :--- | :--- | :--- |
 | [**`omarchy-android`**](https://github.com/Audrey-cn/omarchy-android) | 📱 **Rootless Ubuntu 24.04 ARM64 + Sway Wayland** workstation by day, **~3 W silent pocket Linux server** (built-in battery UPS, SSH / WayVNC / Tailscale) by night — verified with fresh USB SSH after **623s** asleep ([Device report](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh) · [Install](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/initial-install.md#english)). | `Kotlin` `Ubuntu` `Wayland` `Tailscale` |
-| [**`cf-sv9-hackintosh`**](https://github.com/Audrey-cn/cf-sv9-hackintosh) | 🍎 **Near-Native MacBook Experience on Panasonic CF-SV9** (`macOS 14.7.7 &amp; 15.6` · OpenCore 1.0.8 · **SIP enabled**): unlocked **true hardware S3 sleep** (breathing LED, 0 RPM fan, **only 4.1% drain over 14h** / `~0.29%/h`, **2.47s lid-wake**, 25/25 cycles) + full I/O (**USB-C DP/PD, HDMI, GbE, USB-A, native Wi-Fi/BT, circular touchpad &amp; custom Intel SST DMIC array mic**). | `OpenCore` `S3 Sleep` `IntelSSTDMIC` `macOS` |
-| [**`sv1-hackintosh`**](https://github.com/Audrey-cn/sv1-hackintosh) | 🍎 Panasonic Let's Note **CF-SV1** (i5-1135G7 / Iris Xe 80EU) macOS 26 Tahoe + WhateverXe engineering repo, AMI BIOS IFR extractor &amp; low-level display bring-up. | `Python` `OpenCore` `BIOS/IFR` `macOS` |
+| [**`MacField`**](https://github.com/Audrey-cn/MacField/blob/main/README.en.md) | 🍎 **macOS 26 on Intel** · Diagnose boot, display and wake problems with XeControl and field notes from the Panasonic CF-SV1, CF-SV9 and Z690. [EFI references](https://github.com/Audrey-cn/MacField/releases/tag/efi-20261231) · Next up — ARM macOS 27 on an Intel host. | `Swift` `Python` `OpenCore` |
 
 ### 🎮 Bench 03 · Console Porting, AOT Recompilation &amp; Browser Games
 
