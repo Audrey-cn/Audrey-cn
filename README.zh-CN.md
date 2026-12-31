@@ -129,7 +129,7 @@ motto: "硬件规格是建议，不是限制。"
 | 仓库 | 核心亮点 | 技术栈 |
 | :--- | :--- | :--- |
 | [**`omarchy-android`**](https://github.com/Audrey-cn/omarchy-android/blob/main/README.zh-CN.md) | 📱 **免 Root Ubuntu 24.04 ARM64 + Sway Wayland**：白天是随身 AI 工作站，夜间化身 **~3 W 静音、自带电池 UPS 的口袋 Linux 服务器**（SSH / WayVNC / Tailscale），实测锁屏熄屏 **623 秒**后仍可秒连 USB SSH（[实测报告](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh) · [首次安装](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/initial-install.md#新用户首次安装)）。 | `Kotlin` `Ubuntu` `Wayland` `Tailscale` |
-| [**`MacField`**](https://github.com/Audrey-cn/MacField) | 🍎 **Intel 机型上的 macOS 26** · 用 XeControl 体检，结合松下 CF-SV1、CF-SV9 和 Z690 实测记录排查启动、显示与睡醒问题。[EFI 参考包](https://github.com/Audrey-cn/MacField/releases/tag/efi-20261231) · 下一步研究在 Intel 宿主运行 ARM 版 macOS 27。 | `Swift` `Python` `OpenCore` |
+| [**`MacField`**](https://github.com/Audrey-cn/MacField) | 🍎 **Intel 10–14 代 macOS 26 Tahoe 硬核兼容与突破实验室**（`XeControl v2.52.1 Beta 1`）：**i9-13900 裸机 UHD 770 + RX 5700 XT 双卡 Metal 3 与热拔插零花屏**、逐纹理 `CCS_E` 压缩 **`63.65 GB/s`（`+54.6%`）**、Blender EEVEE **70/70** 管线与 M1 Max **5,920/5,920 B** 着色器逐字节对齐、内核 `MSR 0x610` **`44.95 W`** 真锁瓦、免同账号局域网副屏与 AI 诊断闭环（[EFI 参考包](https://github.com/Audrey-cn/MacField/releases/tag/efi-20261231) · 下一站：Intel 宿主运行 ARM 版 macOS 27）。 | `Swift` `C++` `Metal 3` `OpenCore` |
 
 ### 🎮 实验台 03 · 主机移植、静态重编译与浏览器游戏实验室
 

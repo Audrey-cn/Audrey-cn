@@ -129,7 +129,7 @@ motto: "Hardware is a suggestion, not a limitation."
 | Experiment | What's cooking | Tech |
 | :--- | :--- | :--- |
 | [**`omarchy-android`**](https://github.com/Audrey-cn/omarchy-android) | 📱 **Rootless Ubuntu 24.04 ARM64 + Sway Wayland** workstation by day, **~3 W silent pocket Linux server** (built-in battery UPS, SSH / WayVNC / Tailscale) by night — verified with fresh USB SSH after **623s** asleep ([Device report](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/reports/two-device-20261215.md#usb-ssh) · [Install](https://github.com/Audrey-cn/omarchy-android/blob/main/docs/initial-install.md#english)). | `Kotlin` `Ubuntu` `Wayland` `Tailscale` |
-| [**`MacField`**](https://github.com/Audrey-cn/MacField/blob/main/README.en.md) | 🍎 **macOS 26 on Intel** · Diagnose boot, display and wake problems with XeControl and field notes from the Panasonic CF-SV1, CF-SV9 and Z690. [EFI references](https://github.com/Audrey-cn/MacField/releases/tag/efi-20261231) · Next up — ARM macOS 27 on an Intel host. | `Swift` `Python` `OpenCore` |
+| [**`MacField`**](https://github.com/Audrey-cn/MacField/blob/main/README.en.md) | 🍎 **Intel 10th–14th Gen macOS 26 Tahoe Hardware Lab** (`XeControl v2.52.1 Beta 1`): bare-metal **i9-13900 + UHD 770 + RX 5700 XT** dual Metal 3 & zero-artifact HDMI hotplug, **`63.65 GB/s` (`+54.6%`)** per-texture `CCS_E`, Blender EEVEE **70/70** & M1 Max **5,920/5,920 B** shader parity, kernel `MSR 0x610` **44.95 W** clamp, cross-Apple-ID LAN display & AI-ready diagnostics ([EFI Pack](https://github.com/Audrey-cn/MacField/releases/tag/efi-20261231) · Next: ARM macOS 27 on Intel). | `Swift` `C++` `Metal 3` `OpenCore` |
 
 ### 🎮 Bench 03 · Console Porting, AOT Recompilation &amp; Browser Games
 
